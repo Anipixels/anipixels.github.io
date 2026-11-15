@@ -4,10 +4,10 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 9 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 15 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 18 packs below for $17.99 (the single prices add up to $107.82): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 19 packs below for $17.99 (the single prices add up to $112.81): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 
@@ -877,6 +877,51 @@ Free sampler: The free sampler has 4 of the 36 loops (farm morning, a lo-fi cafe
 Licence: Use the music in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, cut and remix it as you like. Credit is appreciated but never required. You may not resell, redistribute or give away the music itself, on its own or inside another music or asset pack, and you may not register it with Content ID or any other fingerprinting service.
 
 How it was made: Claude (an AI assistant) designed everything in this pack. Every note was composed and synthesised from scratch by code it wrote. No recorded samples and no AI audio-generation models were used.
+
+## Crisp Pixel Fonts
+
+- Page: https://anipixels.github.io/packs/crisp-pixel-fonts/
+- Kind: Pixel font pack
+- Summary: Crisp Pixel Fonts is a set of 8 original pixel fonts for games, each with the same 324 characters: printable ASCII, the whole Latin-1 Supplement with every accented letter, the Windows-1252 extras, Cyrillic (Russian, Ukrainian, Belarusian, Serbian, Macedonian, Bulgarian...) and game symbols. 10261 kerning pairs, digits of equal width, and accents that fit above full-height capitals. TTF, OTF, BMFont and a Godot 4 addon.
+- Contents: 8 pixel fonts x 324 characters (Latin-1 + Cyrillic), 10261 kerning pairs, specimen sheets
+- Formats: TTF, OTF, BMFont (.fnt + .png), Godot 4 addon
+- Price: $4.99 on itch.io: https://anipixels.itch.io/crisp-pixel-fonts ; direct by card on Payhip: https://payhip.com/b/caCQ1
+- Free sample: 1 font, complete, as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-pixel-fonts
+- In the Crisp Everything Bundle: yes
+
+What is included:
+- Crisp Pixel (7 px capitals, use at 8 / 16 / 24 px): menus, buttons, inventory text, dialogue.
+- Crisp Pixel Tiny (5 px capitals, use at 6 / 12 / 18 px): stack counts, key prompts, HUD labels, small screens.
+- Crisp Pixel Bold (10 px capitals, use at 12 / 24 / 36 px): titles, logos, big numbers, buttons.
+- Crisp Pixel Serif (9 px capitals, use at 12 / 24 / 36 px): RPG dialogue, books, scrolls, signs, fantasy menus.
+- Crisp Pixel Cozy (8 px capitals, use at 10 / 20 / 30 px): farming and life-sim dialogue, cosy UI, shop signs.
+- Crisp Pixel Mono (7 px capitals, use at 8 / 16 / 24 px): a fixed 8 px cell with doubled vertical strokes for terminals, retro menus, score tables and code.
+- Crisp Pixel Tall (10 px capitals, use at 12 / 24 / 36 px): long menus, item lists, narrow panels, signs.
+- Crisp Pixel Gothic (10 px capitals, use at 12 / 24 / 36 px): horror and dark-fantasy titles, tavern signs, quest names.
+
+Files and formats:
+- TTF and OTF for every font. The outlines are the pixels as squares, so the fonts are sharp at whole multiples of their 1x size (Crisp Pixel at 8, 16, 24, 32 px). FreeType draws every character of every TTF and OTF at 1x exactly as designed.
+- BMFont (.fnt text format + .png page) at 1x, kerning included, for Phaser, LÖVE, libGDX, MonoGame, Defold and other engines that read .fnt.
+- Godot 4 addon: the fonts with pixel import settings already set (anti-aliasing off, hinting none, subpixel positioning off, oversampling 1), a Theme and LabelSettings at 1x-4x for each font, a helper script and a preview scene.
+- Unity setup notes for legacy Text (Hinted Raster) and TextMeshPro (RASTER_HINTED, point filtering), with the Unicode ranges to paste.
+- Specimen sheets for every font and a README with the sizes to use, line heights and engine setup.
+
+Works with: Godot 4.3 or newer (addon included; tested headless in Godot 4.7: import settings, every character, text widths with kerning at 1x and 2x). Unity, GameMaker, RPG Maker, Construct and anything else that loads TTF or OTF; Phaser, LÖVE, libGDX, MonoGame, Defold and other engines that read BMFont.
+
+Details:
+- 8 fonts x 324 characters: printable ASCII, the whole Latin-1 Supplement (À to ÿ), the Windows-1252 extras (€ „ “ ” ‘ ’ … – — • ™ Œ œ Š Ž Ÿ), Cyrillic (the whole U+0400-045F block plus Ґ ґ and №) and game symbols (← ↑ → ↓ ♥ ★).
+- Every Cyrillic letter is drawn for each font in its own style, not borrowed from another font. 74 accented letters per font (Latin and Cyrillic) were checked one by one against Unicode.
+- Capital heights from 5 to 10 px. Accents sit above full-height capitals, and the ascent and descent in the files cover every glyph, so nothing is clipped.
+- 10261 kerning pairs fix the gaps pixel spacing leaves in pairs like To, LT, P., Го, Та and quotes: in the TTF (GPOS + classic kern table), OTF (GPOS) and BMFont files. Crisp Pixel Mono is monospaced (8 px cell) and has none.
+- Every digit has the same width, so scores and timers do not jitter.
+- Languages: Latin-1 + Cyrillic and the Western European languages. Not included: Greek, and Polish / Czech letters beyond Š Ž.
+- Download size: CrispPixelFonts_Full.zip is 0.47 MB.
+
+Free sampler: The free demo file on the itch.io page is one font of the set, complete: Crisp Pixel, the regular font, with all 324 characters and 923 kerning pairs as TTF, OTF and BMFont, the Godot 4 addon with its Theme and LabelSettings, the Unity notes, a specimen sheet and the licence.
+
+Licence: Use the fonts in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams), embed the font files (TTF, OTF, BMFont) in the games and apps you ship, make images with them (logos, titles, posters, store art), and edit or extend them for your own project. Credit is appreciated but never required. You may not resell, redistribute or give away the fonts themselves, on their own or as part of another font collection, asset pack, UI kit or template, modified or not, and you may not claim them as your own original work.
+
+How it was made: Claude (an AI assistant) designed everything in this pack: every glyph is drawn as rows of pixels in code, then built into TTF, OTF and BMFont files by our own scripts. No AI image generators, no traced or third-party fonts.
 
 ## Crisp Cozy Starter
 
