@@ -1,13 +1,13 @@
 # Anipixels: full pack facts
 
-> Anipixels makes royalty-free game asset packs named "Crisp ...": UI and gameplay sound effects, music loops and jingles, UI kits, icons, sprite-sheet and real-time Godot VFX, low-poly PS1-style 3D props and a Ren'Py GUI kit, plus a Godot 4 game template. The packs are sold on itch.io and direct by card on Payhip; each has a free sampler, and most have a playable browser demo. This site describes each pack, compares them by job, and offers three free browser tools built from the free samplers, plus how-to guides for Godot 4 and Ren'Py 8.
+> Anipixels makes royalty-free game asset packs named "Crisp ...": UI and gameplay sound effects, music loops and jingles, UI kits, icons, sprite-sheet and real-time Godot VFX, low-poly PS1-style 3D props and two Ren'Py GUI kits, plus a Godot 4 game template. The packs are sold on itch.io and direct by card on Payhip; each has a free sampler, and most have a playable browser demo. This site describes each pack, compares them by job, and offers three free browser tools built from the free samplers, plus how-to guides for Godot 4 and Ren'Py 8.
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 15 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 22 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 19 packs below for $17.99 (the single prices add up to $112.81): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 20 packs below for $17.99 (the single prices add up to $119.80): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 
@@ -922,6 +922,50 @@ Free sampler: The free demo file on the itch.io page is one font of the set, com
 Licence: Use the fonts in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams), embed the font files (TTF, OTF, BMFont) in the games and apps you ship, make images with them (logos, titles, posters, store art), and edit or extend them for your own project. Credit is appreciated but never required. You may not resell, redistribute or give away the fonts themselves, on their own or as part of another font collection, asset pack, UI kit or template, modified or not, and you may not claim them as your own original work.
 
 How it was made: Claude (an AI assistant) designed everything in this pack: every glyph is drawn as rows of pixels in code, then built into TTF, OTF and BMFont files by our own scripts. No AI image generators, no traced or third-party fonts.
+
+## Crisp Quest VN
+
+- Page: https://anipixels.github.io/packs/crisp-quest-vn/
+- Kind: UI kit (Ren'Py)
+- Summary: Crisp Quest VN is a complete fantasy RPG GUI for Ren'Py 8, for quest stories, adventure romances, dungeon crawls and any visual novel with swords, spells or taverns in it. It is a ready-to-run Ren'Py project: open it in the launcher and every screen is already styled, in 6 material themes (Carved Wood, Parchment & Ink, Stone & Iron, Royal Gold, Elven Silver, Arcane) that players can switch in Preferences.
+- Contents: A complete Ren'Py 8 project: every screen restyled in 6 switchable material themes (82 images per theme), Fredoka font, tavern demo script
+- Formats: Ren'Py 8 project (gui.rpy, screens.rpy, theme script), PNG images drawn for 1920 x 1080, Fredoka font (OFL)
+- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-quest-vn ; direct by card on Payhip: https://payhip.com/b/pcnL4
+- Free sample: 17 images as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-quest-vn
+- In the Crisp Everything Bundle: yes
+
+What is included:
+- Dialogue: a framed dialogue box with corner ornaments and a surface texture per material, a pointed name plate with rivets, a bobbing click-to-continue arrow, narration and text input.
+- Choices: raised idle, hover and locked (insensitive) choice buttons with jewel ends.
+- Quick menu in a small framed tray: Back, History, Skip, Auto, Save, Q.Save, Q.Load, Prefs.
+- Main menu: a landscape per theme (sunset peaks, an ink-sketch sun, a moonlit fort, a crimson palace, elven spires with fireflies, an arcane tower under the stars), an ornate button panel and the title on a ribbon.
+- Game menu: a window with a title bar and a sunk button column, used by Save, Load, Preferences, History, About and Help.
+- Save / Load: 6 framed slots per page with thumbnail wells, hover corner brackets and page buttons.
+- Preferences: radio buttons, check boxes, sliders with a jewel knob, and a theme picker with one jewel per theme.
+- Also: confirm box, notify toast, skip plaque, NVL journal page, scroll bars, bars, speech bubbles and thought bubbles (for Ren'Py's bubble feature), a cursor per theme and a window icon.
+- 6 themes: Carved Wood, Parchment & Ink, Stone & Iron, Royal Gold, Elven Silver and Arcane. Each theme is its own drawing (corner shape, frame, ornaments, surface texture and main-menu landscape), not a recolour. Players switch theme in Preferences and the choice is remembered.
+- Demo script: a short tavern quest with two placeholder characters (a mage and a knight) that reaches every screen.
+
+Files and formats:
+- A complete Ren'Py 8 project: the default Ren'Py template with the art and settings filled in (gui.rpy, screens.rpy, crispquest_themes.rpy, options.rpy and a demo script.rpy).
+- 492 PNG images: 82 per theme in 6 theme folders, drawn for 1920 x 1080.
+- The free Fredoka font (SIL Open Font License 1.1), included unchanged with its licence.
+- README.txt with a quick start, how to copy the kit into an existing project, how to lock a game to one theme, and notes on resolution and fonts.
+
+Works with: Ren'Py 8 (tested in Ren'Py 8.5). The images are plain PNGs, but the screens and theme switching are Ren'Py code, so this kit is made for Ren'Py only.
+
+Details:
+- Drop-in: it is the default Ren'Py template with the art and settings filled in, so the screens work like stock Ren'Py and the Ren'Py documentation applies.
+- One line picks the starting theme; one more hides the picker and locks your game to it (you can then delete the other theme folders).
+- Text is real Ren'Py text in the free Fredoka font. Nothing is baked into the images, so every language and every button label works. Swap in any font with three lines.
+- Drawn for 1920 x 1080 (the Ren'Py default). Ren'Py scales it to any window, including 1280 x 720 and fullscreen. There is no separate 1280 x 720 layout.
+- Ren'Py 8.5: lint passes with no errors. The screenshots are real Ren'Py renders of the included project.
+
+Free sampler: The free demo file on the itch.io page has 17 images from the Carved Wood theme at 1920 x 1080 scale, with set-up notes: the dialogue box, name plate, click-to-continue arrow, choice buttons (idle, hover, locked), quick menu tray, confirm box and buttons, notify toast, skip plaque and the cursor.
+
+Licence: Use the graphics and the project in any number of commercial or non-commercial games and visual novels (including game jams). Edit, recolour, resize or otherwise modify everything, and ship the images inside your finished game. Credit is appreciated but never required. You may not resell, redistribute or give away the kit itself, on its own or as part of another asset pack, GUI kit or template, modified or not, and you may not claim the graphics as your own original work in an asset pack. The bundled Fredoka font keeps its own open licence (OFL).
+
+How it was made: Claude (an AI assistant) designed everything in this pack: every image is drawn procedurally by code it wrote. No AI image generators, no traced or third-party art. The only third-party file is the free Fredoka font (SIL Open Font License 1.1), included unchanged. The screenshots are real Ren'Py renders of the included project; the demo characters are simple placeholder shapes.
 
 ## Crisp Cozy Starter
 
