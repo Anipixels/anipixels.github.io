@@ -4,7 +4,7 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 22 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 27 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 ## Choosing a pack
 
@@ -33,10 +33,11 @@ Prices are in US dollars as listed on 22 November 2026; the store page always sh
 - [Crisp Cozy Music](https://anipixels.github.io/packs/crisp-cozy-music/): 36 seamless cozy music loops (farm, cafe, rain, night, village, festival, winter), a lite mix of each, 20 stingers. WAV + OGG. Contents: 36 loops in 11 moods, a lite mix of each, and 20 stingers. Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis, Godot 4 addon. Works with: Any engine that plays OGG or WAV; Godot 4 addon included. Price $6.99. Buy: https://anipixels.itch.io/crisp-cozy-music . Buy direct by card: https://payhip.com/b/m2J3R . Free sampler (11 music files) and browser demo: https://anipixels.itch.io/crisp-cozy-music-free
 - [Crisp Pixel Fonts](https://anipixels.github.io/packs/crisp-pixel-fonts/): 8 pixel fonts for games, 324 characters each: every Latin-1 accent and Cyrillic, kerning, tabular digits. TTF, OTF, BMFont, Godot 4. Contents: 8 pixel fonts x 324 characters (Latin-1 + Cyrillic), 10261 kerning pairs, specimen sheets. Formats: TTF, OTF, BMFont (.fnt + .png), Godot 4 addon. Works with: Any engine that loads TTF, OTF or BMFont; Godot 4 addon included (4.3+). Price $4.99. Buy: https://anipixels.itch.io/crisp-pixel-fonts . Buy direct by card: https://payhip.com/b/caCQ1 . Free sample (1 font, complete): a free demo file on the same page, https://anipixels.itch.io/crisp-pixel-fonts
 - [Crisp Quest VN](https://anipixels.github.io/packs/crisp-quest-vn/): Fantasy RPG GUI kit for Ren'Py 8: every screen restyled, 6 switchable material themes, drop-in 1920x1080 project. Contents: A complete Ren'Py 8 project: every screen restyled in 6 switchable material themes (82 images per theme), Fredoka font, tavern demo script. Formats: Ren'Py 8 project (gui.rpy, screens.rpy, theme script), PNG images drawn for 1920 x 1080, Fredoka font (OFL). Works with: Ren'Py 8 only (tested in 8.5). Price $6.99. Buy: https://anipixels.itch.io/crisp-quest-vn . Buy direct by card: https://payhip.com/b/pcnL4 . Free sample (17 images): a free demo file on the same page, https://anipixels.itch.io/crisp-quest-vn
+- [Crisp Fantasy SFX](https://anipixels.github.io/packs/crisp-fantasy-sfx/): 690 fantasy & RPG sounds: swords, bows, magic, monsters, dungeon, loot, UI, fanfares + 16 stereo loops. 48/24 WAV + OGG. Contents: 690 sounds in 12 folders. Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis. Works with: Any engine that plays WAV or OGG; tested in Godot 4.7 (AudioStreamRandomizer bank included). Price $6.99. Buy: https://anipixels.itch.io/crisp-fantasy-sfx . Free sample (24 sounds): a free demo file on the same page, https://anipixels.itch.io/crisp-fantasy-sfx
 
 ## Bundle
 
-- [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle): all 20 packs above for $17.99 (the single prices add up to $119.80). Buy direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (below) is not in it.
+- [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle): all 21 packs above for $17.99 (the single prices add up to $126.79). Buy direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (below) is not in it.
 
 ## Godot 4 game template (sold on its own, not in the bundle)
 
@@ -44,7 +45,7 @@ Prices are in US dollars as listed on 22 November 2026; the store page always sh
 
 ## Free browser tools
 
-- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/): plays the 133 free sampler sounds from the seven sound packs, with search, pack filter, volume and copy-file-name.
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/): plays the 157 free sampler sounds from the eight sound packs, with search, pack filter, volume and copy-file-name.
 - [UI kit 9-slice preview](https://anipixels.github.io/tools/ui-kit-preview/): live resize of the Crisp Kit, Crisp Quest, Crisp Pixel and Crisp Cute sampler pieces using their 9-slice borders, on light or dark.
 - [VFX sprite sheet player](https://anipixels.github.io/tools/vfx-player/): plays the 12 Crisp Juice sampler sprite sheets on a canvas with speed, loop, blend and background controls.
 
