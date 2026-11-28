@@ -4,10 +4,10 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 27 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 28 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 21 packs below for $17.99 (the single prices add up to $126.79): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 22 packs below for $17.99 (the single prices add up to $133.78): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 
@@ -1007,6 +1007,50 @@ Details:
 - Loudness-matched, zero dead air (first-sample onset), zero clipping, peak <= -1 dBFS.
 
 Free sampler: The free Download demo file on itch.io has 24 representative WAV + OGG sounds across all folders, or audition all 690 sounds in the embedded browser soundboard.
+
+Licence: Use the sounds in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, layer, pitch or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the sounds themselves, on their own or as part of another sound library or asset pack, modified or not, and you may not claim them as your own original work in a sound library.
+
+How it was made: Every sound is synthesised from scratch by code that was written with Claude, an AI assistant. No recorded samples and no AI audio-generation models were used.
+
+## Crisp Retro SFX
+
+- Page: https://anipixels.github.io/packs/crisp-retro-sfx/
+- Kind: Sound effects pack
+- Summary: Crisp Retro SFX is a dual-era library of 827 crisp 8-bit & 16-bit procedural sound effects for retro, platformer, arcade and pixel RPG games across 12 folders — plus 14 seamless 14-second stereo ambience loops, 48 kHz/24-bit WAV masters, 44.1/16 WAV + OGG, sounds.csv, and a tested Godot 4 sound bank.
+- Contents: 827 sounds in 12 folders
+- Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis
+- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-retro-sfx
+- Free sample: 24 sounds as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-retro-sfx
+- In the Crisp Everything Bundle: yes
+
+What is included:
+- UI_Menus (84): 8-bit & 16-bit hovers, cursor moves, confirms, cancels, errors, pauses, inventory & sliders
+- Dialogue_Text (66): paired 8-bit & 16-bit character text blips (hero, sage, fairy, robot, goblin, boss, shopkeeper)
+- Movement_Footsteps (88): light/high/double/spring jumps, dashes, landings, ladders, swims & retro footsteps
+- Coins_Pickups (76): classic coins, 8-step combo ladders, gems, hearts, 1-UP chimes, keys, chests & power-ups
+- Weapons_Projectiles (90): 8-bit & 16-bit lasers, blasters, charge shots (+ 3 s loop), swords, bows & bombs
+- Hits_Explosions (86): light/heavy hits, armor deflects, crits, shields, LFSR & FM explosions & brick shatters
+- Enemies_Bosses (72): slimes, bats, skeletons, mechs, aliens, ghosts, boss roars/telegraphs & spawns
+- Platformer_World (73): switches, levers, doors, platform hum loop (3 s), bounce pads, checkpoints & warp pipes
+- Retro_RPG_Magic (72): battle transitions, fire/ice/thunder/heal spells, buffs/debuffs, potions & shop cues
+- Arcade_Racing_Misc (58): 3-2-1-GO countdowns, pinball bumpers, combo ladders, thruster/score loops (3 s) & cards
+- Fanfares_Stingers (48): original C major / A minor 8-bit & 16-bit stage clear, victory, game over & level-up melodies
+- Ambience_Loops (14): 14 seamless 14-second circular stereo loops (dungeon, starfield, arcade, haunted castle, cyber matrix & more)
+
+Files and formats:
+- WAV: 44.1 kHz, 16-bit, stereo (for editing and highest quality).
+- OGG Vorbis: small files, ready for Godot, Unity, GameMaker and web.
+- Every sound is loudness-matched, starts on its first sample (no dead air) and peaks at or below -1 dBFS.
+
+Works with: Tested headless in Godot 4.7 (AudioStreamRandomizer .tres + CrispRetro autoload). Standard WAV and OGG files import into Unity, Unreal, GameMaker, RPG Maker and web engines (not tested in those engines by us).
+
+Details:
+- 827 sounds across 12 folders (226 named sounds; 208 multi-take cues), 8.9 minutes of audio.
+- 18 seamless stereo loops: 14 ambience loops (14 s) + 4 gameplay loops (3 s).
+- Downloads: CrispRetroSFX_Full.zip (86.43 MB), OGG-only (8.37 MB), 48 kHz/24-bit Masters (140.96 MB) + sounds.csv.
+- Tested headless in Godot 4.7 (CrispRetro autoload + AudioStreamRandomizer .tres); standard WAV/OGG import into other engines (not tested in those engines by us).
+
+Free sampler: The free Download demo on itch.io has 24 WAV + OGG sounds, plus a playable 8-bit / 16-bit browser soundboard.
 
 Licence: Use the sounds in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, layer, pitch or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the sounds themselves, on their own or as part of another sound library or asset pack, modified or not, and you may not claim them as your own original work in a sound library.
 
