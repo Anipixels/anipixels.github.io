@@ -36,9 +36,11 @@ Prices are in US dollars as listed on 3 December 2026; the store page always sho
 - [Crisp Fantasy SFX](https://anipixels.github.io/packs/crisp-fantasy-sfx/): 690 fantasy & RPG sounds: swords, bows, magic, monsters, dungeon, loot, UI, fanfares + 16 stereo loops. 48/24 WAV + OGG. Contents: 690 sounds in 12 folders. Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis. Works with: Any engine that plays WAV or OGG; tested in Godot 4.7 (AudioStreamRandomizer bank included). Price $6.99. Buy: https://anipixels.itch.io/crisp-fantasy-sfx . Free sample (24 sounds): a free demo file on the same page, https://anipixels.itch.io/crisp-fantasy-sfx
 - [Crisp Retro SFX](https://anipixels.github.io/packs/crisp-retro-sfx/): 827 8-bit & 16-bit retro SFX: jumps, coins, lasers, explosions, text blips, fanfares + 14 stereo loops. Contents: 827 sounds in 12 folders. Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis. Works with: Any engine that plays WAV or OGG; tested in Godot 4.7 (AudioStreamRandomizer bank included). Price $6.99. Buy: https://anipixels.itch.io/crisp-retro-sfx . Free sample (24 sounds): a free demo file on the same page, https://anipixels.itch.io/crisp-retro-sfx
 
-## Bundle
+## Bundles
 
 - [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle): all 22 packs above for $17.99 (the single prices add up to $133.78). Buy direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (below) is not in it.
+- [Crisp Complete SFX Bundle](https://itch.io/s/229392/crisp-complete-sfx-bundle): 9 packs for $12.99 (instead of $49.91). All 9 sound effect packs (cozy, UI, fantasy RPG, retro, puzzle, cards, winter, jingles) in one purchase.
+- [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle): 7 packs for $11.99 (instead of $42.93). 4 UI kits (casual, fantasy RPG, pixel RPG, pastel cozy), 2 icon libraries (vector + 16x16 pixel) and 8 pixel fonts.
 
 ## Godot 4 game template (sold on its own, not in the bundle)
 

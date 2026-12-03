@@ -7,7 +7,7 @@ Licence (the LICENSE.txt in every pack and sampler): use the files in any number
 Prices are in US dollars as listed on 3 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 22 packs below for $17.99 (the single prices add up to $133.78): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 22 packs below for $17.99 (the single prices add up to $133.78): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (9 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (7 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 

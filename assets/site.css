@@ -119,6 +119,11 @@ section { margin-bottom: 52px; }
 .price-was { color: var(--muted); text-decoration: line-through; margin-left: 8px; font-weight: 600; font-size: 1.05rem; }
 @media (max-width: 880px) { .bundle { grid-template-columns: 160px minmax(0, 1fr); } .bundle-buy { grid-column: 1 / -1; } }
 @media (max-width: 560px) { .bundle { grid-template-columns: minmax(0, 1fr); padding: 18px; } .bundle-cover { max-width: 320px; } }
+.grid-bundles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; margin-top: 16px; }
+.mini-bundle { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: 18px 20px; }
+.mini-bundle h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.mini-bundle p { margin: 0; }
+.mini-bundle-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
 .pack-card { display: flex; flex-direction: column; overflow: hidden; }
 .pack-card .cover { aspect-ratio: 630 / 500; background: var(--bg2); }
