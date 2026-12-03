@@ -4,7 +4,7 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 28 November 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 3 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 ## Choosing a pack
 
