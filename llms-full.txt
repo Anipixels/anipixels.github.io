@@ -643,7 +643,8 @@ Details:
 - Real-world metres, origins at the base, fronts facing the same way. Wall props (picture frame, wall clock, wall shelf, fireplace, flower box) have their back on the origin, so they snap straight onto a wall.
 - The fern fronds and leaf cards use alpha clip (cut-out, threshold 0.5).
 - The scene screenshots are Blender renders of the real files at 480 x 270 with 15-bit colour and dithering, shown 4x.
-- Download size: CrispPSXCozyCabin_Full.zip is 22.40 MB.
+- Includes an offline searchable CATALOG.html browser inside the zip (search & filter all 63 props, inspect dimensions/tris, switch preview scenes, and copy GLB/FBX/OBJ/Godot paths).
+- Download size: CrispPSXCozyCabin_Full.zip is 21.37 MB.
 
 Free sampler: The free sampler has 8 of the 63 props as .glb, .fbx and .obj with the shared 512 px texture atlas: chair, mug, bread loaf, jam jar, crate, barrel, pumpkin and lantern.
 
