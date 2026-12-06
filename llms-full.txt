@@ -4,7 +4,7 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 3 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 6 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
 The Crisp Everything Bundle contains all 22 packs below for $17.99 (the single prices add up to $133.78): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (9 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (7 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
@@ -50,7 +50,7 @@ Details:
 - 4 style sets x 36 files with identical names (click, hover, select, confirm, cancel, error, open, close, toggles, slider tick, notify, text blip, unlock): point your code at another folder and the whole UI changes style.
 - 3 tuned ladders: slider_step (8 steps), combo_up (4 steps), star (3 steps); 3 seamless stereo loops: charge, loading, scroll.
 - Loudness-matched (quiet hovers, louder confirms), peaks at or below -1 dBFS; WAV 44.1 kHz / 16-bit and OGG Vorbis, plus a 48 kHz / 24-bit master of the 341 new sounds.
-- Godot 4 sound bank included (tested headless in Godot 4.7.2); a Unity package and notes (not tested inside Unity); sounds.csv data sheet.
+- Godot 4 sound bank included (tested headless in Godot 4.7.2); Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); sounds.csv data sheet & offline searchable CATALOG.html browser.
 - Every 1.x file is unchanged in v2.0: same names, same folders, same audio.
 
 Free sampler: The free sampler has 20 of the 583 sounds as WAV and OGG: click soft, click wood, hover soft, toggle on, toggle off, confirm, cancel, error, notification 03, menu open, menu close, achievement, level up, retro confirm, fantasy unlock, soft toggle on, scifi notify, item swap, voice mumble mid and level up small (the nine sounds the Godot UI-sound guide's code loads are all in it).
@@ -103,7 +103,7 @@ Details:
 - 5 tuned ladders in C major pentatonic: combo_bell, combo_pluck and combo_kalimba (12 steps each), merge_step (8), star_award (3): play the next step for each chained match and a cascade turns into a little melody.
 - 4 seamless stereo loops: fuse, score count, special shimmer, timer tick.
 - Loudness-matched, peaks at or below -1 dBFS; WAV 44.1 kHz / 16-bit and OGG Vorbis.
-- Godot 4 sound bank included (one line to play any sound, takes picked for you); Unity notes included.
+- Godot 4 sound bank included (one line to play any sound, takes picked for you); Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); sounds.csv & offline searchable CATALOG.html browser.
 - Every v1.0 file is unchanged in v2.0: same names, same folders, same audio.
 
 Free sampler: The free sampler has 20 of the 355 sounds as WAV and OGG: match 3, match 4, combo bell 03, swap, line blast, bomb explode, color bomb, star 3, line clear 4, level complete, gem land, match 5 soft, combo kalimba 05, rocket launch, bubble pop, cluster pop, merge step 04, coin, level complete 3star and mahjong clack.
@@ -140,6 +140,7 @@ Details:
 - Each jingle exists in all three styles with the same melody: pick the style that fits your game, or mix them (for example chiptune in levels, cozy in menus).
 - Every file ends in its own natural reverb tail, so jingles never cut off abruptly.
 - Jingles are mixed a little louder than typical sound effects, so duck your music under them.
+- Includes sounds.csv metadata, offline searchable CATALOG.html browser in the OGG zip, and Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor).
 
 Free sampler: The free sampler has 9 of the 45 jingles as WAV and OGG: level complete, game over and item get, each in all three styles.
 
@@ -187,7 +188,7 @@ Details:
 - 9 seamless loops, including 2 stereo table ambiences of 16 s.
 - Loudness-matched, peaks at or below -1 dBFS; WAV 44.1 kHz / 16-bit and OGG Vorbis.
 - Tuned: stingers in C major / C minor; combo steps and reel stops climb the C major pentatonic scale.
-- Godot 4 sound bank included (one line to play any sound, takes picked for you); Unity notes included.
+- Godot 4 sound bank included (one line to play any sound, takes picked for you); Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); sounds.csv & offline searchable CATALOG.html browser.
 - Every v1.0 file is unchanged in v2.0: same names, same folders, same audio.
 
 Free sampler: The free sampler has 20 of the 419 sounds as WAV and OGG: card flip, card deal, shuffle riffle, card reveal rare, hit light, heal, turn start, victory, chip stack, jackpot, card place wood, card flip table, card draw fast, chip riffle, dice roll tray, relic pickup, potion use, slot win small, spinner and slot lever.
@@ -254,7 +255,7 @@ Details:
 - 36 seamless loops: 25 stereo ambience loops of 12 to 14 s, plus cooking, fishing, purr, fire and rain loops.
 - 21 minutes of audio. One-shots are loudness-matched, start on their first sample and peak at or below -1 dBFS.
 - Downloads: everything in one 193 MB zip, or OGG only (17 MB), or WAV in 4 parts (227 MB of WAV and 20 MB of OGG unzipped).
-- Godot 4 sound bank included: one AudioStreamRandomizer per sound and a one-line play() autoload. Unity notes are included too.
+- Godot 4 sound bank included: one AudioStreamRandomizer per sound and a one-line play() autoload; Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); sounds.csv & offline searchable CATALOG.html browser.
 - Tuned to C major pentatonic, so sounds layered together stay in tune. Footsteps come in 6 takes, voices in 5 syllables; hovers and ticks are mixed quiet.
 - The interface folders use the same names, loudness and key as Crisp UI, so the two packs can be mixed.
 
@@ -300,6 +301,7 @@ Details:
 - Anything heard often has 2 to 6 variations; footsteps, rustles and sweeping are mixed quiet, because they play constantly.
 - Ladders: crop_pop_01 to 05 and pick_up_01 to 05 climb a scale, hammer_nail_01 to 04 rise as the nail goes in, crop_grow_01 to 03 are sprout / growing / grown, and splash_01 to 04 go from pebble to big fish.
 - Jingles, coins, bells and pickups are tuned to C major pentatonic, so they stay in tune with each other and with the other Crisp packs.
+- Includes sounds.csv metadata, offline searchable CATALOG.html sound browser, and Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor).
 - All 306 sounds are also included, unchanged, in Crisp Cozy 2.0, which adds the interface sounds and 1,057 more; both share the same loudness and key.
 
 Free sampler: The free sampler has 20 of the 306 sounds as WAV and OGG: 5 farming sounds, 3 cooking sounds (one of them a sizzle loop), 1 crafting sound, 3 fishing sounds, 2 animal calls, 3 gathering sounds, 2 home and shop sounds and 1 day-cycle stinger.
@@ -392,7 +394,8 @@ Details:
 - Icons are 32 px (1x) and 64 px (2x). Transparent PNG, straight alpha.
 - palette.json lists the hex colours of every theme.
 - No font is bundled. The demo and screenshots use the system font; any rounded bold font fits (Baloo 2, Fredoka and Nunito are free).
-- Download size: CrispKit_Full.zip is 8.95 MB.
+- Version 1.1: includes 16 matched UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Download size: CrispKit_Full.zip is 9.93 MB.
 
 Free sampler: The free sampler has 57 pieces as PNG (1x and 2x) and SVG, with a sheets.json of sizes and 9-slice borders: 26 pieces from the mint theme, 3 colour pieces (star full, star empty, coin), 20 white icons and 8 input prompts.
 
@@ -440,7 +443,8 @@ Details:
 - Slots are 48 px and icons 32 px at 1x (96 px and 64 px at 2x). Transparent PNG, straight alpha.
 - palette.json lists the hex colours of every theme, the rarity colours and the bar colours.
 - No font is bundled and no piece has lettering baked in. The demo and screenshots use the system serif; any bold serif fits (Cinzel, Alegreya and EB Garamond are free).
-- Download size: CrispQuest_Full.zip is 11.21 MB.
+- Version 1.1: includes 16 matched RPG UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Download size: CrispQuest_Full.zip is 11.63 MB.
 
 Free sampler: The free sampler has 52 pieces as PNG (1x and 2x) and SVG, with a sheets.json of sizes and 9-slice borders: 34 pieces from the Carved Wood theme, 15 white icons and 3 colour icons.
 
@@ -492,7 +496,8 @@ Details:
 - Every pixel is fully opaque or fully transparent. Each theme uses 16 colours; icons, rarity borders and bar fills share a 41-colour palette.
 - The 1x files suit 320 x 180 to 640 x 360 games; use 2x, 3x or 4x (or scale 1x in your engine) for larger screens. Use whole-number scales with texture filtering off.
 - No piece has lettering baked in.
-- Download size: CrispPixel_Full.zip is 4.42 MB.
+- Version 1.1: includes 16 matched 16-bit UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Download size: CrispPixel_Full.zip is 5.02 MB.
 
 Free sampler: The free sampler has 53 pieces as PNG at 1x, 2x, 3x and 4x, with a sheets.json of sizes and 9-slice borders: 35 pieces from the Oak & Brass theme and 18 icons.
 
@@ -540,7 +545,8 @@ Details:
 - Icons are 32 px at 1x and 64 px at 2x. Transparent PNG, straight alpha.
 - Every theme was checked for contrast: body text on the paper colour is 7:1 or better, and button labels use white with an outline in the art's own line colour. palette.json lists the numbers.
 - Font: Fredoka (free, SIL Open Font License 1.1) is included unchanged with its licence. No piece has text baked in.
-- Download size: CrispCute_Full.zip is 10.22 MB.
+- Version 1.1: includes 16 matched cozy UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Download size: CrispCute_Full.zip is 10.89 MB.
 
 Free sampler: The free sampler has 54 images as PNG (1x and 2x) and SVG, with a sheets.json of sizes and 9-slice borders and the free Fredoka font: 34 pieces from the Strawberry Milk theme and 20 colour icons.
 
@@ -682,7 +688,8 @@ Details:
 - Text is real Ren'Py text in the free Fredoka font. Nothing is baked into the images, so every language and every button label works.
 - Drawn for 1920 x 1080 (the Ren'Py default). Ren'Py scales it to any window, including 1280 x 720 and fullscreen. There is no separate 1280 x 720 layout.
 - Tested in Ren'Py 8.5.3: lint passes with no errors, and every screen was rendered in all six themes (the screenshots are those renders).
-- Download size: CrispCuteVN_Full.zip is 2.77 MB.
+- Version 1.1: includes 16 matched cozy UI & character voice-blip OGG sounds pre-wired into buttons and dialogue via crispcute_audio.rpy (Ren'Py 8.5 lint passes with 0 errors).
+- Download size: CrispCuteVN_Full.zip is 2.75 MB.
 
 Free sampler: The free sampler has 17 images from the Strawberry Milk theme at 1920 x 1080 scale, with set-up notes: the dialogue textbox, heart name tag, click-to-continue heart, choice buttons (idle, hover, locked), quick menu tray, confirm box, notify and skip pop-ups and the cursor.
 
@@ -734,7 +741,8 @@ Details:
 - Atlas cells have no padding: use nearest-neighbour (point) filtering and whole-number scales.
 - Same palette, outline and light direction as the Crisp Pixel UI kit, and the icons fit its 20 px slots. They are new drawings, not the icons from that kit.
 - Icons only: the slot frames in the screenshots are not part of the pack.
-- Download size: CrispPixelIcons_Full.zip is 1.53 MB.
+- Includes an offline pixel-crisp CATALOG.html icon browser (485 icons across 1x/2x/4x scales, 4 backdrops, 1-click Copy CrispPixelIcons.tex(...) & path).
+- Download size: CrispPixelIcons_Full.zip is 1.47 MB.
 
 Free sampler: The free sampler has 42 of the 485 icons as PNG at 1x, 2x, 3x and 4x, with an icons.json of names and categories. The 16 px PNGs of those 42 icons are shown here, enlarged 3x with no smoothing.
 
@@ -821,8 +829,8 @@ Details:
 - 472 sounds in 12 folders (149 named sounds; 133 of them come in several takes).
 - 15 seamless loops: 12 stereo ambience loops of 16 s, plus sled and skating loops.
 - 11 minutes of audio. One-shots are loudness-matched, start on their first sample and peak at or below -1 dBFS.
-- Downloads: everything in one 96 MB zip, or OGG only (8 MB).
-- Godot 4 sound bank included: one AudioStreamRandomizer per sound and a one-line play() autoload.
+- Downloads: native 48 kHz / 24-bit WAV studio masters (v1.1), 44.1 kHz / 16-bit WAV + OGG (91.66 MiB), or OGG only (7.77 MiB), plus sounds.csv & offline searchable CATALOG.html browser.
+- Godot 4 sound bank included: one AudioStreamRandomizer per sound and a one-line play() autoload; Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor).
 - Tuned to C major pentatonic like Crisp Cozy, so the two packs layer in tune. Every jingle and music-box tune is an original melody: no carols.
 - Cozy, never shrill: every file was measured so that none is brighter than Crisp Cozy, and none is a copy of a Crisp Cozy sound.
 
@@ -871,7 +879,7 @@ Details:
 - Seamless: exact whole bars, cut to the sample; reverb tails are folded into the start, so nothing clicks or cuts off.
 - Mastered to -16 LUFS integrated, true peak under -1 dBTP: every track sits at the same volume.
 - Downloads: OGG + Godot addon in one 74 MB zip; WAV in 7 parts (1008 MB).
-- Godot 4 addon: play, cross-fade, melody on/off, stingers with ducking, beat position, example scene. Unity and GameMaker notes; a TRACKS.csv cue sheet.
+- Godot 4 addon: play, cross-fade, melody on/off, stingers with ducking, beat position, example scene. Offline searchable CATALOG.html music browser (all 92 tracks & stingers), TRACKS.csv cue sheet, plus Unity C# starter script (Unity/CrispMusicPlayer.cs: dual-deck crossfade, synced lite toggle, stinger ducking — written for Unity 2021.3+ / Unity 6; not compiled or tested inside the Unity editor).
 
 Free sampler: The free sampler has 4 of the 36 loops (farm morning, a lo-fi cafe, a night lullaby and a village market), each with its lite mix, and 3 of the 20 stingers, as OGG with loop tags.
 
@@ -975,7 +983,7 @@ How it was made: Claude (an AI assistant) designed everything in this pack: ever
 - Summary: Crisp Fantasy SFX is a complete library of 690 procedural sound effects for fantasy and RPG games across 12 folders: melee and ranged weapons, combat impacts, elemental and holy magic, monsters, footsteps, dungeon doors and traps, loot and smithing, RPG UI, original fanfares, buffs/status cues, and 16 seamless 14-second stereo ambience loops. Loudness-matched, royalty-free, with 48 kHz/24-bit WAV masters, 44.1/16 WAV + OGG, sounds.csv, and a tested Godot 4 sound bank.
 - Contents: 690 sounds in 12 folders
 - Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis
-- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-fantasy-sfx
+- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-fantasy-sfx ; direct by card on Payhip: https://payhip.com/b/agycX
 - Free sample: 24 sounds as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-fantasy-sfx
 - In the Crisp Everything Bundle: yes
 
@@ -1003,7 +1011,7 @@ Works with: Tested headless in Godot 4.7 (AudioStreamRandomizer .tres + autoload
 Details:
 - 690 sounds in 12 folders (175 named sounds; multi-take variations for repeated gameplay cues).
 - 19 seamless stereo loops: 16 ambience loops (14 s) + 3 gameplay loops (3 s).
-- Formats: 44.1 kHz / 16-bit WAV + OGG Vorbis + tested Godot 4 sound bank + separate 48 kHz / 24-bit WAV masters (in Master_48k24 zip) + sounds.csv.
+- Formats: 44.1 kHz / 16-bit WAV + OGG Vorbis + tested Godot 4 sound bank + Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor) + separate 48 kHz / 24-bit WAV masters (in Master_48k24 zip) + sounds.csv & offline searchable CATALOG.html browser.
 - Tested headless in Godot 4.7 with AudioStreamRandomizer .tres groups and CrispFantasy autoload; standard WAV/OGG files import into Unity, Unreal, GameMaker and web engines (not tested in those engines by us).
 - Loudness-matched, zero dead air (first-sample onset), zero clipping, peak <= -1 dBFS.
 
@@ -1020,7 +1028,7 @@ How it was made: Every sound is synthesised from scratch by code that was writte
 - Summary: Crisp Retro SFX is a dual-era library of 827 crisp 8-bit & 16-bit procedural sound effects for retro, platformer, arcade and pixel RPG games across 12 folders — plus 14 seamless 14-second stereo ambience loops, 48 kHz/24-bit WAV masters, 44.1/16 WAV + OGG, sounds.csv, and a tested Godot 4 sound bank.
 - Contents: 827 sounds in 12 folders
 - Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis
-- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-retro-sfx
+- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-retro-sfx ; direct by card on Payhip: https://payhip.com/b/tINZu
 - Free sample: 24 sounds as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-retro-sfx
 - In the Crisp Everything Bundle: yes
 
