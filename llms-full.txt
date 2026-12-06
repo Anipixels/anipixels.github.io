@@ -394,7 +394,7 @@ Details:
 - Icons are 32 px (1x) and 64 px (2x). Transparent PNG, straight alpha.
 - palette.json lists the hex colours of every theme.
 - No font is bundled. The demo and screenshots use the system font; any rounded bold font fits (Baloo 2, Fredoka and Nunito are free).
-- Version 1.1: includes 16 matched UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Version 1.1: includes 16 matched UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), a starter Unity/CrispUiAudio.cs C# helper (for Unity 2021.3+ / Unity 6, not compiled/tested in the Unity editor), and an offline searchable CATALOG.html visual + audio browser.
 - Download size: CrispKit_Full.zip is 9.93 MB.
 
 Free sampler: The free sampler has 57 pieces as PNG (1x and 2x) and SVG, with a sheets.json of sizes and 9-slice borders: 26 pieces from the mint theme, 3 colour pieces (star full, star empty, coin), 20 white icons and 8 input prompts.
@@ -443,7 +443,7 @@ Details:
 - Slots are 48 px and icons 32 px at 1x (96 px and 64 px at 2x). Transparent PNG, straight alpha.
 - palette.json lists the hex colours of every theme, the rarity colours and the bar colours.
 - No font is bundled and no piece has lettering baked in. The demo and screenshots use the system serif; any bold serif fits (Cinzel, Alegreya and EB Garamond are free).
-- Version 1.1: includes 16 matched RPG UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Version 1.1: includes 16 matched RPG UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), a starter Unity/CrispUiAudio.cs C# helper (for Unity 2021.3+ / Unity 6, not compiled/tested in the Unity editor), and an offline searchable CATALOG.html visual + audio browser.
 - Download size: CrispQuest_Full.zip is 11.63 MB.
 
 Free sampler: The free sampler has 52 pieces as PNG (1x and 2x) and SVG, with a sheets.json of sizes and 9-slice borders: 34 pieces from the Carved Wood theme, 15 white icons and 3 colour icons.
@@ -496,7 +496,7 @@ Details:
 - Every pixel is fully opaque or fully transparent. Each theme uses 16 colours; icons, rarity borders and bar fills share a 41-colour palette.
 - The 1x files suit 320 x 180 to 640 x 360 games; use 2x, 3x or 4x (or scale 1x in your engine) for larger screens. Use whole-number scales with texture filtering off.
 - No piece has lettering baked in.
-- Version 1.1: includes 16 matched 16-bit UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Version 1.1: includes 16 matched 16-bit UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), a starter Unity/CrispUiAudio.cs C# helper (for Unity 2021.3+ / Unity 6, not compiled/tested in the Unity editor), and an offline searchable CATALOG.html visual + audio browser.
 - Download size: CrispPixel_Full.zip is 5.02 MB.
 
 Free sampler: The free sampler has 53 pieces as PNG at 1x, 2x, 3x and 4x, with a sheets.json of sizes and 9-slice borders: 35 pieces from the Oak & Brass theme and 18 icons.
@@ -545,7 +545,7 @@ Details:
 - Icons are 32 px at 1x and 64 px at 2x. Transparent PNG, straight alpha.
 - Every theme was checked for contrast: body text on the paper colour is 7:1 or better, and button labels use white with an outline in the art's own line colour. palette.json lists the numbers.
 - Font: Fredoka (free, SIL Open Font License 1.1) is included unchanged with its licence. No piece has text baked in.
-- Version 1.1: includes 16 matched cozy UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), and an offline searchable CATALOG.html visual + audio browser.
+- Version 1.1: includes 16 matched cozy UI sound effects (OGG + WAV), headless-verified Godot 4 ui_audio.gd helper (connect_buttons(self)), a starter Unity/CrispUiAudio.cs C# helper (for Unity 2021.3+ / Unity 6, not compiled/tested in the Unity editor), and an offline searchable CATALOG.html visual + audio browser.
 - Download size: CrispCute_Full.zip is 10.89 MB.
 
 Free sampler: The free sampler has 54 images as PNG (1x and 2x) and SVG, with a sheets.json of sizes and 9-slice borders and the free Fredoka font: 34 pieces from the Strawberry Milk theme and 20 colour icons.
