@@ -340,7 +340,7 @@ Files and formats:
 - sheets.json with frame count, cell size, columns, rows, fps and loop flag for every sheet.
 - A Godot 4 project you can open and play, with the addon in Godot/addons/crisp_vfx.
 
-Works with: Godot 4 (4.3 or newer): copy the addon folder into your project and drag an effect scene into your level, or call CrispVfx.spawn(); each scene plays when it appears and removes itself when it finishes. Unity, GameMaker, Construct, Phaser, Defold and others: import a sheet and slice it as a grid using the cell size from sheets.json (Unity: Sprite Mode Multiple, Slice, Grid By Cell Size; GameMaker: Import Strip Image; Phaser: load.spritesheet with frameWidth and frameHeight), then play the frames at 30 fps. No Unity prefabs or animation clips are included.
+Works with: Godot 4 (4.3 or newer): copy the addon folder into your project and drag an effect scene into your level, or call CrispVfx.spawn(); each scene plays when it appears and removes itself when it finishes. Unity, GameMaker, Construct, Phaser, Defold and others: import a sheet and slice it as a grid using the cell size from sheets.json (Unity: Sprite Mode Multiple, Slice, Grid By Cell Size, or drop in the included starter Unity/CrispJuiceSpritePlayer.cs helper; GameMaker: Import Strip Image; Phaser: load.spritesheet with frameWidth and frameHeight), then play the frames at 30 fps. No Unity prefabs or animation clips are included (the starter C# helper was written cleanly against Unity 2021.3+ / Unity 6 APIs and not tested in the Unity editor).
 
 Details:
 - Version 2.0: 81 new effects (149 in total), a free update for existing owners. Everything that was in v1.0 is unchanged.
@@ -351,6 +351,7 @@ Details:
 - 21 sheets (glows, sparkles, lightning, fireworks and similar) are marked "additive": true in sheets.json: they look best with additive blending on dark backgrounds and also work with normal blending.
 - The text pops are English words drawn as shapes (not a font), with a dark outline and shadow so they read on light and dark backgrounds.
 - sheets.json lists frame count, cell size, columns, rows, fps, loop and additive flags for every sheet.
+- Includes an offline searchable CATALOG.html browser (animated 149-effect preview with 1-click path copy) and a starter Unity/CrispJuiceSpritePlayer.cs C# helper (for Unity 2021.3+ / Unity 6, not compiled or tested in the Unity editor).
 - Download size: CrispJuice_Full.zip is 51 MB.
 
 Free sampler: The free sampler has 12 of the 149 effects, with sheets.json and the Godot 4 project: gem_burst_blue, match_pop_pink, star_burst_gold, coin_burst_gold, sunburst_rays_gold_loop, confetti_burst_01, ring_shockwave_white, tap_ripple, sparkle_twinkle_white_loop, text_great, fire_burst_orange and emote_heart.
@@ -959,16 +960,19 @@ What is included:
 Files and formats:
 - A complete Ren'Py 8 project: the default Ren'Py template with the art and settings filled in (gui.rpy, screens.rpy, crispquest_themes.rpy, options.rpy and a demo script.rpy).
 - 492 PNG images: 82 per theme in 6 theme folders, drawn for 1920 x 1080.
+- v1.1 matched audio: 16 RPG UI & voice-blip SFX (OGG Vorbis) wired into crispquest_audio.rpy and screens (UI hover/click/cancel, parchment choice select, page flip, scroll open/close, confirm/toast & warm/arcane voice blips).
+- Offline searchable CATALOG.html browser (switchable 6-theme GUI previewer + 16-SFX player + 1-click path copy).
 - The free Fredoka font (SIL Open Font License 1.1), included unchanged with its licence.
 - README.txt with a quick start, how to copy the kit into an existing project, how to lock a game to one theme, and notes on resolution and fonts.
 
-Works with: Ren'Py 8 (tested in Ren'Py 8.5). The images are plain PNGs, but the screens and theme switching are Ren'Py code, so this kit is made for Ren'Py only.
+Works with: Ren'Py 8 (tested in Ren'Py 8.5). The images and OGG sounds are standard files, and the screens, audio hooks and theme switching are Ren'Py code built for Ren'Py 8.
 
 Details:
-- Drop-in: it is the default Ren'Py template with the art and settings filled in, so the screens work like stock Ren'Py and the Ren'Py documentation applies.
+- Drop-in: it is the default Ren'Py template with the art, matched audio and settings filled in, so the screens work like stock Ren'Py and the Ren'Py documentation applies.
 - One line picks the starting theme; one more hides the picker and locks your game to it (you can then delete the other theme folders).
 - Text is real Ren'Py text in the free Fredoka font. Nothing is baked into the images, so every language and every button label works. Swap in any font with three lines.
 - Drawn for 1920 x 1080 (the Ren'Py default). Ren'Py scales it to any window, including 1280 x 720 and fullscreen. There is no separate 1280 x 720 layout.
+- Includes offline searchable CATALOG.html and 16 wired fantasy RPG UI & voice-blip sounds (crispquest_audio.rpy).
 - Ren'Py 8.5: lint passes with no errors. The screenshots are real Ren'Py renders of the included project.
 
 Free sampler: The free demo file on the itch.io page has 17 images from the Carved Wood theme at 1920 x 1080 scale, with set-up notes: the dialogue box, name plate, click-to-continue arrow, choice buttons (idle, hover, locked), quick menu tray, confirm box and buttons, notify toast, skip plaque and the cursor.

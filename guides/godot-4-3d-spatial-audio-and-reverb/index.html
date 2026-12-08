@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Set Up 3D Spatial Audio, Reverb Zones and Occlusion in Godot 4 | Anipixels</title>
+<meta name="description" content="Add 3D positional AudioStreamPlayer3D sound effects with distance attenuation, Area3D reverb rooms, and raycast wall occlusion in Godot 4. Tested code.">
+<link rel="canonical" href="https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anipixels">
+<meta property="og:title" content="How to Set Up 3D Spatial Audio, Reverb Zones and Occlusion in Godot 4 | Anipixels">
+<meta property="og:description" content="Add 3D positional AudioStreamPlayer3D sound effects with distance attenuation, Area3D reverb rooms, and raycast wall occlusion in Godot 4. Tested code.">
+<meta property="og:url" content="https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/">
+<meta property="og:image" content="https://anipixels.github.io/assets/packs/crisp-fantasy-sfx/cover.png">
+<meta property="og:image:width" content="630">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Crisp Fantasy SFX cover image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12141a">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/#article",
+   "headline": "How to set up 3D spatial audio, reverb zones and wall occlusion in Godot 4",
+   "description": "Add 3D positional AudioStreamPlayer3D sound effects with distance attenuation, Area3D reverb rooms, and raycast wall occlusion in Godot 4. Tested code.",
+   "url": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/",
+   "mainEntityOfPage": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/",
+   "image": [
+    "https://anipixels.github.io/assets/packs/crisp-fantasy-sfx/cover.png"
+   ],
+   "datePublished": "2026-12-08",
+   "dateModified": "2026-12-08",
+   "author": {
+    "@type": "Organization",
+    "name": "Anipixels",
+    "url": "https://anipixels.github.io/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Anipixels",
+    "url": "https://anipixels.github.io/"
+   },
+   "inLanguage": "en",
+   "proficiencyLevel": "Beginner"
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/#howto",
+   "name": "How to set up 3D spatial audio, reverb zones and wall occlusion in Godot 4",
+   "description": "Set AudioStreamPlayer3D to ATTENUATION_INVERSE_DISTANCE with sensible unit_size and max_distance values on a dedicated SFX3D bus, use an Area3D with reverb_bus_enabled to blend into an AudioEffectReverb bus inside caves or taverns, and cast a 3D physics ray from the listener to muffle blocked emitters through a low-pass bus.",
+   "url": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/",
+   "image": "https://anipixels.github.io/assets/packs/crisp-fantasy-sfx/cover.png",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Configure 3D distance attenuation and variation",
+     "text": "Use inverse-distance falloff and AudioStreamRandomizer so 3D impacts and footsteps sit cleanly in space.",
+     "url": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/#attenuation"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Add Area3D reverb zones for interiors and caves",
+     "text": "Enable reverb_bus_enabled on room volumes and attach an AudioEffectReverb bus.",
+     "url": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/#reverb"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Muffle sounds behind walls with a 3D raycast",
+     "text": "Route blocked emitters to a low-pass Muffled3D bus when geometry sits between listener and source.",
+     "url": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/#occlusion"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Anipixels",
+     "item": "https://anipixels.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://anipixels.github.io/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to set up 3D spatial audio, reverb zones and wall occlusion in Godot 4",
+     "item": "https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body style="--accent:#f2c05c">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="../../index.html"><img src="../../assets/favicon.svg" alt="" width="30" height="30">ANIPIXELS</a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../../index.html#packs">Packs</a></li>
+<li><a href="../../index.html#tools">Free tools</a></li>
+<li><a href="../../guides/index.html" aria-current="page">Guides</a></li>
+<li><a href="../../index.html#games">Games</a></li>
+<li><a href="../../index.html#about">About</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Anipixels</a></li><li><a href="../index.html">Guides</a></li><li aria-current="page">How to set up 3D spatial audio, reverb zones and wall occlusion in Godot 4</li></ol></nav>
+<article class="guide">
+<span class="pill">Guide</span>
+<h1>How to set up 3D spatial audio, reverb zones and wall occlusion in Godot 4</h1>
+<p class="guide-meta">Updated 8 Dec 2026. Tested in Godot 4.7.2. By Anipixels.</p>
+<p class="pack-line"><strong>Pack for this guide:</strong> <a href="../../packs/crisp-fantasy-sfx/index.html">Crisp Fantasy SFX</a> (<a class="ext" href="https://anipixels.itch.io/crisp-fantasy-sfx" rel="noopener">free sampler on itch.io</a>). Also fits: <a href="../../packs/crisp-cozy-winter/index.html">Crisp Cozy Winter</a>, <a href="../../packs/crisp-psx-cozy-cabin/index.html">Crisp PSX Cozy Cabin</a>, <a href="../../packs/crisp-cozy/index.html">Crisp Cozy</a>, <a href="../../packs/crisp-retro-sfx/index.html">Crisp Retro SFX</a>.</p>
+<div class="card callout answer">
+<p><strong>Short answer:</strong> Set <code>AudioStreamPlayer3D</code> to <code>ATTENUATION_INVERSE_DISTANCE</code> with sensible <code>unit_size</code> and <code>max_distance</code> values on a dedicated <code>SFX3D</code> bus, use an <code>Area3D</code> with <code>reverb_bus_enabled</code> to blend into an <code>AudioEffectReverb</code> bus inside caves or taverns, and cast a 3D physics ray from the listener to muffle blocked emitters through a low-pass bus.</p>
+</div>
+
+<nav class="toc" aria-label="Steps">
+<h2>Steps</h2>
+<ol>
+<li><a href="#attenuation">Configure 3D distance attenuation and variation</a></li>
+<li><a href="#reverb">Add Area3D reverb zones for interiors and caves</a></li>
+<li><a href="#occlusion">Muffle sounds behind walls with a 3D raycast</a></li>
+</ol>
+</nav>
+
+<section id="attenuation">
+<h2>1. Configure 3D distance attenuation and variation</h2>
+<p class="code-label">spatial_sfx.gd</p>
+<pre><code>class_name SpatialSfx
+extends Node3D
+## Spawns one-shot 3D sound effects with inverse-distance attenuation and randomized pitch/takes.
+
+@export var default_bus := &amp;"SFX3D"
+
+
+static func configure(player: AudioStreamPlayer3D, unit_size := 4.0, max_distance := 36.0, max_db := 3.0) -&gt; void:
+	player.attenuation_model = AudioStreamPlayer3D.ATTENUATION_INVERSE_DISTANCE
+	player.unit_size = unit_size
+	player.max_distance = max_distance
+	player.max_db = max_db
+	player.doppler_tracking = AudioStreamPlayer3D.DOPPLER_TRACKING_DISABLED
+
+
+static func make_randomizer(paths: PackedStringArray, random_pitch := 1.07, random_volume_db := 1.2) -&gt; AudioStreamRandomizer:
+	var rand := AudioStreamRandomizer.new()
+	rand.playback_mode = AudioStreamRandomizer.PLAYBACK_RANDOM_NO_REPEATS
+	rand.random_pitch = random_pitch
+	rand.random_volume_offset_db = random_volume_db
+	for path in paths:
+		var stream := load(path) as AudioStream
+		if stream != null:
+			rand.add_stream(-1, stream, 1.0)
+	return rand
+
+
+func play_at(world_pos: Vector3, stream: AudioStream, bus := default_bus, volume_db := 0.0) -&gt; AudioStreamPlayer3D:
+	if stream == null:
+		return null
+	var player := AudioStreamPlayer3D.new()
+	configure(player)
+	player.stream = stream
+	player.bus = bus
+	player.volume_db = volume_db
+	add_child(player)
+	player.global_position = world_pos
+	player.finished.connect(player.queue_free)
+	player.play()
+	return player</code></pre>
+<ul>
+<li><code>ATTENUATION_INVERSE_DISTANCE</code> gives natural near-field presence while fading smoothly as players walk away up to <code>max_distance</code>.</li>
+<li>Pairing <code>AudioStreamPlayer3D</code> with <code>AudioStreamRandomizer</code> (<code>PLAYBACK_RANDOM_NO_REPEATS</code>) prevents repetitive footsteps or impacts on combat loops.</li>
+<li>In this guide, tests load real sampler OGG files from <a href="../../packs/crisp-fantasy-sfx/index.html">Crisp Fantasy SFX</a> (<code>step_stone_walk_01.ogg</code>, <code>step_grass_walk_01.ogg</code>, <code>amb_tavern_hearth.ogg</code>) and <a href="../../packs/crisp-cozy-winter/index.html">Crisp Cozy Winter</a> Free (<code>footstep_ice_walk_01.ogg</code>).</li>
+</ul>
+</section>
+
+<section id="reverb">
+<h2>2. Add Area3D reverb zones for interiors and caves</h2>
+<p class="code-label">reverb_zone.gd</p>
+<pre><code>class_name ReverbZone
+extends Node
+## Configures an Area3D reverb zone and ensures the target bus has an AudioEffectReverb.
+
+
+static func ensure_reverb_bus(bus_name := &amp;"CaveReverb", room_size := 0.72, damping := 0.45, wet := 0.42) -&gt; int:
+	var idx := AudioServer.get_bus_index(bus_name)
+	if idx == -1:
+		idx = AudioServer.bus_count
+		AudioServer.add_bus(idx)
+		AudioServer.set_bus_name(idx, bus_name)
+		AudioServer.set_bus_send(idx, &amp;"Master")
+	for i in AudioServer.get_bus_effect_count(idx):
+		if AudioServer.get_bus_effect(idx, i) is AudioEffectReverb:
+			return idx
+	var fx := AudioEffectReverb.new()
+	fx.room_size = room_size
+	fx.damping = damping
+	fx.wet = wet
+	AudioServer.add_bus_effect(idx, fx)
+	return idx
+
+
+static func configure_area(area: Area3D, bus_name := &amp;"CaveReverb", amount := 0.55, uniformity := 0.6) -&gt; void:
+	area.reverb_bus_enabled = true
+	area.reverb_bus_name = bus_name
+	area.reverb_bus_amount = clampf(amount, 0.0, 1.0)
+	area.reverb_bus_uniformity = clampf(uniformity, 0.0, 1.0)</code></pre>
+<p>Place an <code>Area3D</code> around a stone cavern, dungeon hall, or tavern, set <code>reverb_bus_enabled = true</code> pointing at <code>CaveReverb</code>, and tune <code>reverb_bus_amount</code>. Calling <code>ReverbZone.ensure_reverb_bus()</code> ensures the <code>AudioEffectReverb</code> bus exists even before you customize it in the Audio dock.</p>
+</section>
+
+<section id="occlusion">
+<h2>3. Muffle sounds behind walls with a 3D raycast</h2>
+<p class="code-label">audio_occlusion.gd</p>
+<pre><code>class_name AudioOcclusion
+extends Node
+## Checks line of sight from listener to a 3D sound emitter and routes blocked sounds to a low-pass bus.
+
+@export var clear_bus := &amp;"SFX3D"
+@export var occluded_bus := &amp;"Muffled3D"
+@export var clear_volume_db := 0.0
+@export var occluded_volume_db := -7.5
+@export var wall_mask: int = 1
+
+
+static func ensure_muffled_bus(bus_name := &amp;"Muffled3D", cutoff_hz := 1150.0) -&gt; int:
+	var idx := AudioServer.get_bus_index(bus_name)
+	if idx == -1:
+		idx = AudioServer.bus_count
+		AudioServer.add_bus(idx)
+		AudioServer.set_bus_name(idx, bus_name)
+		AudioServer.set_bus_send(idx, &amp;"Master")
+	for i in AudioServer.get_bus_effect_count(idx):
+		if AudioServer.get_bus_effect(idx, i) is AudioEffectLowPassFilter:
+			return idx
+	var lp := AudioEffectLowPassFilter.new()
+	lp.cutoff_hz = cutoff_hz
+	AudioServer.add_bus_effect(idx, lp)
+	return idx
+
+
+func update_player(player: AudioStreamPlayer3D, listener_pos: Vector3, exclude: Array[RID] = []) -&gt; bool:
+	var space := player.get_world_3d().direct_space_state
+	var query := PhysicsRayQueryParameters3D.create(listener_pos, player.global_position, wall_mask, exclude)
+	var hit := space.intersect_ray(query)
+	var blocked := not hit.is_empty()
+	player.bus = occluded_bus if blocked else clear_bus
+	player.volume_db = occluded_volume_db if blocked else clear_volume_db
+	return blocked</code></pre>
+<ul>
+<li>Casting <code>PhysicsRayQueryParameters3D.create()</code> from the listener or camera to <code>player.global_position</code> detects intervening walls on your world collision mask.</li>
+<li>Routing occluded sources to a <code>Muffled3D</code> bus with an <code>AudioEffectLowPassFilter</code> cuts harsh highs while keeping spatial direction clear.</li>
+</ul>
+</section>
+
+<section id="tested">
+<h2>How this was tested</h2>
+<p>Run headless in Godot 4.7.2 with real OGG samples from <code>Crisp Fantasy SFX</code> and <code>Crisp Cozy Winter Free</code>: verified <code>SFX3D</code>, <code>CaveReverb</code> (<code>AudioEffectReverb</code>) and <code>Muffled3D</code> (<code>AudioEffectLowPassFilter</code>) buses, 3D <code>AudioStreamRandomizer</code> playback at world coordinates, <code>Area3D</code> reverb zone properties, and 3D physics raycast occlusion toggling cleanly between clear and wall-blocked states.</p>
+</section>
+
+<section id="free-assets" aria-label="Free assets to try">
+<div class="card callout">
+<h2>Free assets to try</h2>
+<p><strong>Crisp Cozy Winter Free</strong>: free winter footsteps, ice cracks, snow impacts and cozy fireside SFX ready to drop into 3D scenes. <a class="ext" href="https://anipixels.itch.io/crisp-cozy-winter-free" rel="noopener">Download Crisp Cozy Winter Free</a>.</p>
+<p>Get 3D-ready combat, ambience loops, footsteps and dungeon SFX in <a href="../../packs/crisp-fantasy-sfx/index.html">Crisp Fantasy SFX</a> ($6.99, free sampler on the pack page), <a href="../../packs/crisp-cozy-winter/index.html">Crisp Cozy Winter</a> ($4.99), or grab all Crisp audio packs together in the <a class="ext" href="https://itch.io/s/229392/crisp-complete-sfx-bundle" rel="noopener">Crisp Complete SFX Bundle</a>. Claude (an AI assistant) designed everything in this pack (procedural synthesis + clean post-processing). All 23 Crisp packs are also in the <a class="ext" href="https://itch.io/s/203391/crisp-everything-bundle" rel="noopener">Crisp Everything Bundle</a> for $17.99.</p>
+</div>
+</section>
+
+<section>
+<h2>More guides</h2>
+<ul>
+<li><a href="../godot-4-cozy-sfx-and-ambience/index.html">How to add footsteps, ambience loops and pitch-varied SFX in Godot 4</a></li>
+<li><a href="../godot-4-psx-ps1-graphics/index.html">How to make a PS1 (PSX) look in Godot 4</a></li>
+</ul>
+<p><a href="../index.html">All guides</a></p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="cols">
+<div>
+<h2>How these are made</h2>
+<p>Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.</p>
+</div>
+<div>
+<h2>Licence for the sampler files on this site</h2>
+<p>The free sampler files used on this site may be used in any number of commercial and non-commercial projects, modified freely, and credit is not required. They may not be resold, redistributed or given away as files, on their own or inside another asset pack, sound library, UI kit or template. <a href="../../index.html#licence">Full licence texts</a>.</p>
+</div>
+</div>
+<p><a href="../../packs/compare/index.html">Which Crisp pack do I need?</a> Every pack by job, with contents, formats, engines, prices and free samplers.</p>
+<p>Anipixels sells its packs on itch.io and, for a direct card checkout, on Payhip: the same packs at the same price.
+Prices are in US dollars as listed on 6 December 2026; the store page always shows the current price.
+This site makes no external requests and uses no cookies, analytics or trackers.</p>
+</div>
+</footer>
+</body>
+</html>

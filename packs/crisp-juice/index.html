@@ -223,6 +223,7 @@
 <li>21 sheets (glows, sparkles, lightning, fireworks and similar) are marked &quot;additive&quot;: true in sheets.json: they look best with additive blending on dark backgrounds and also work with normal blending.</li>
 <li>The text pops are English words drawn as shapes (not a font), with a dark outline and shadow so they read on light and dark backgrounds.</li>
 <li>sheets.json lists frame count, cell size, columns, rows, fps, loop and additive flags for every sheet.</li>
+<li>Includes an offline searchable CATALOG.html browser (animated 149-effect preview with 1-click path copy) and a starter Unity/CrispJuiceSpritePlayer.cs C# helper (for Unity 2021.3+ / Unity 6, not compiled or tested in the Unity editor).</li>
 <li>Download size: CrispJuice_Full.zip is 51 MB.</li>
 </ul>
 </section>
@@ -234,7 +235,7 @@
 <li>sheets.json with frame count, cell size, columns, rows, fps and loop flag for every sheet.</li>
 <li>A Godot 4 project you can open and play, with the addon in Godot/addons/crisp_vfx.</li>
 </ul>
-<p><strong>Works with:</strong> Godot 4 (4.3 or newer): copy the addon folder into your project and drag an effect scene into your level, or call CrispVfx.spawn(); each scene plays when it appears and removes itself when it finishes. Unity, GameMaker, Construct, Phaser, Defold and others: import a sheet and slice it as a grid using the cell size from sheets.json (Unity: Sprite Mode Multiple, Slice, Grid By Cell Size; GameMaker: Import Strip Image; Phaser: load.spritesheet with frameWidth and frameHeight), then play the frames at 30 fps. No Unity prefabs or animation clips are included.</p>
+<p><strong>Works with:</strong> Godot 4 (4.3 or newer): copy the addon folder into your project and drag an effect scene into your level, or call CrispVfx.spawn(); each scene plays when it appears and removes itself when it finishes. Unity, GameMaker, Construct, Phaser, Defold and others: import a sheet and slice it as a grid using the cell size from sheets.json (Unity: Sprite Mode Multiple, Slice, Grid By Cell Size, or drop in the included starter Unity/CrispJuiceSpritePlayer.cs helper; GameMaker: Import Strip Image; Phaser: load.spritesheet with frameWidth and frameHeight), then play the frames at 30 fps. No Unity prefabs or animation clips are included (the starter C# helper was written cleanly against Unity 2021.3+ / Unity 6 APIs and not tested in the Unity editor).</p>
 </section>
 
 <section>
