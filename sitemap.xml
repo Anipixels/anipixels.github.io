@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://anipixels.github.io/</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://anipixels.github.io/packs/crisp-ui/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://anipixels.github.io/packs/crisp-ui/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-puzzle/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-jingles/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-cards/</loc><lastmod>2026-12-06</lastmod></url>
@@ -18,7 +18,7 @@
 <url><loc>https://anipixels.github.io/packs/crisp-pixel-icons/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-juice-particles/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-cozy-winter/</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://anipixels.github.io/packs/crisp-cozy-music/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://anipixels.github.io/packs/crisp-cozy-music/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-pixel-fonts/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-quest-vn/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-pixel-vn/</loc><lastmod>2026-12-06</lastmod></url>
@@ -41,4 +41,6 @@
 <url><loc>https://anipixels.github.io/guides/godot-4-adaptive-music-and-stingers/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://anipixels.github.io/guides/godot-4-gpu-particles-and-vfx-shaders/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://anipixels.github.io/guides/godot-4-3d-spatial-audio-and-reverb/</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://anipixels.github.io/guides/godot-4-retro-sfx-and-pitch-variation/</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://anipixels.github.io/guides/godot-4-audio-bus-mixer-and-settings-menu/</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
