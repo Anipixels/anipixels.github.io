@@ -4,7 +4,7 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 6 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 9 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 ## Choosing a pack
 
@@ -36,11 +36,12 @@ Prices are in US dollars as listed on 6 December 2026; the store page always sho
 - [Crisp Pixel VN](https://anipixels.github.io/packs/crisp-pixel-vn/): Pixel-art fantasy RPG GUI kit for Ren'Py 8: every screen restyled, 6 switchable themes, matched RPG SFX, pixel-sharp 1920x1080. Contents: A complete Ren'Py 8 project: every screen restyled in 6 switchable themes (555 PNG images, 16 OGG UI/voice-blip SFX, Crisp Pixel font, offline CATALOG.html, tavern demo script). Formats: Ren'Py 8 project (gui.rpy, screens.rpy, crisppixel_themes.rpy, crisppixel_audio.rpy), 4x integer PNG images for 1920 x 1080, 16 OGG SFX, Crisp Pixel bitmap font, offline CATALOG.html. Works with: Ren'Py 8 only (tested in 8.5). Price $6.99. Buy: https://anipixels.itch.io/crisp-pixel-vn . Free sample (17 images): a free demo file on the same page, https://anipixels.itch.io/crisp-pixel-vn
 - [Crisp Fantasy SFX](https://anipixels.github.io/packs/crisp-fantasy-sfx/): 690 fantasy & RPG sounds: swords, bows, magic, monsters, dungeon, loot, UI, fanfares + 16 stereo loops. 48/24 WAV + OGG. Contents: 690 sounds in 12 folders. Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis. Works with: Any engine that plays WAV or OGG; tested in Godot 4.7 (AudioStreamRandomizer bank included). Price $6.99. Buy: https://anipixels.itch.io/crisp-fantasy-sfx . Buy direct by card: https://payhip.com/b/agycX . Free sample (24 sounds): a free demo file on the same page, https://anipixels.itch.io/crisp-fantasy-sfx
 - [Crisp Retro SFX](https://anipixels.github.io/packs/crisp-retro-sfx/): 827 8-bit & 16-bit retro SFX: jumps, coins, lasers, explosions, text blips, fanfares + 14 stereo loops. Contents: 827 sounds in 12 folders. Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis. Works with: Any engine that plays WAV or OGG; tested in Godot 4.7 (AudioStreamRandomizer bank included). Price $6.99. Buy: https://anipixels.itch.io/crisp-retro-sfx . Buy direct by card: https://payhip.com/b/tINZu . Free sample (24 sounds): a free demo file on the same page, https://anipixels.itch.io/crisp-retro-sfx
+- [Crisp Sci-Fi SFX](https://anipixels.github.io/packs/crisp-sci-fi-sfx/): 623 sci-fi SFX: lasers, shields, HUD UI, cyber hacking, airlocks, mecha & space + 14 stereo loops. Contents: 623 sounds in 12 folders. Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis. Works with: Any engine that plays WAV or OGG; tested in Godot 4.7 (AudioStreamRandomizer bank included). Price $6.99. Buy: https://anipixels.itch.io/crisp-sci-fi-sfx . Free sample (25 sounds): a free demo file on the same page, https://anipixels.itch.io/crisp-sci-fi-sfx
 
 ## Bundles
 
-- [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle): all 23 packs above for $17.99 (the single prices add up to $142.77). Buy direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (below) is not in it.
-- [Crisp Complete SFX Bundle](https://itch.io/s/229392/crisp-complete-sfx-bundle): 9 packs for $12.99 (instead of $51.91). All 9 sound effect packs (cozy, UI, fantasy RPG, retro, puzzle, cards, winter, jingles) in one purchase.
+- [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle): all 24 packs above for $17.99 (the single prices add up to $149.76). Buy direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter (below) is not in it.
+- [Crisp Complete SFX Bundle](https://itch.io/s/229392/crisp-complete-sfx-bundle): 10 packs for $12.99 (instead of $58.90). All 10 sound effect packs (cozy, UI, fantasy RPG, sci-fi, retro, puzzle, cards, winter, jingles) in one purchase.
 - [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle): 8 packs for $11.99 (instead of $49.92). 4 UI kits (casual, fantasy RPG, pixel RPG, pastel cozy), Crisp Pixel VN for Ren'Py, 2 icon libraries (vector + 16x16 pixel) and 8 pixel fonts.
 
 ## Godot 4 game template (sold on its own, not in the bundle)
@@ -49,7 +50,7 @@ Prices are in US dollars as listed on 6 December 2026; the store page always sho
 
 ## Free browser tools
 
-- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/): plays the 181 free sampler sounds from the nine sound packs, with search, pack filter, volume and copy-file-name.
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/): plays the 206 free sampler sounds from the ten sound packs, with search, pack filter, volume and copy-file-name.
 - [UI kit 9-slice preview](https://anipixels.github.io/tools/ui-kit-preview/): live resize of the Crisp Kit, Crisp Quest, Crisp Pixel and Crisp Cute sampler pieces using their 9-slice borders, on light or dark.
 - [VFX sprite sheet player](https://anipixels.github.io/tools/vfx-player/): plays the 12 Crisp Juice sampler sprite sheets on a canvas with speed, loop, blend and background controls.
 

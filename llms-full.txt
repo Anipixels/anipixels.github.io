@@ -4,10 +4,10 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 6 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 9 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 23 packs below for $17.99 (the single prices add up to $142.77): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (9 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 24 packs below for $17.99 (the single prices add up to $149.76): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (10 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 
@@ -1107,6 +1107,50 @@ Details:
 - Tested headless in Godot 4.7 (CrispRetro autoload + AudioStreamRandomizer .tres); Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); standard WAV/OGG import into other engines.
 
 Free sampler: The free Download demo on itch.io has 24 WAV + OGG sounds, plus a playable 8-bit / 16-bit browser soundboard.
+
+Licence: Use the sounds in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, layer, pitch or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the sounds themselves, on their own or as part of another sound library or asset pack, modified or not, and you may not claim them as your own original work in a sound library.
+
+How it was made: Every sound is synthesised from scratch by code that was written with Claude, an AI assistant. No recorded samples and no AI audio-generation models were used.
+
+## Crisp Sci-Fi SFX
+
+- Page: https://anipixels.github.io/packs/crisp-sci-fi-sfx/
+- Kind: Sound effects pack
+- Summary: Crisp Sci-Fi SFX is a complete library of 623 procedural futuristic sound effects for space, cyberpunk, sci-fi shooter, strategy and narrative games across 12 folders — plus 14 seamless 14-second stereo ambience loops, 48 kHz/24-bit WAV masters, 44.1/16 WAV + OGG, sounds.csv, and a tested Godot 4 sound bank.
+- Contents: 623 sounds in 12 folders
+- Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis
+- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-sci-fi-sfx
+- Free sample: 25 sounds as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-sci-fi-sfx
+- In the Crisp Everything Bundle: yes
+
+What is included:
+- HUD_Terminal_UI (72): D-Dorian holo hovers, clicks, confirms, cancels, access granted/denied, scanner pings & sliders
+- Weapons_Energy (59): lasers, plasma cannons, railguns, pulse SMG, ion sniper, energy sword, EMP & 3 s beam loop
+- Impacts_Shields (63): hull hits, energy shield deflect/recharge/break, plasma burns, ship explosions & shockwaves
+- Mecha_Robots (50): light/heavy servos, mech stomps & pistons, droid chirps, turret scans & robot speech
+- Spaceship_Flight (43): thruster bursts, afterburners, hyperdrive charges, warp jumps, alarms & 3 s engine/radar loops
+- Doors_Airlocks (42): sliding doors, heavy bulkheads, airlock depressurize/pressurize, DTMF keypads & forcefields
+- Cyber_Hacking (63): mechanical keystrokes, matrix bursts, firewall blocks, breach wins, decodes & server rack chirps
+- Movement_Suit (66): mag-boot steps, exo sprints, jetpack ignites/puffs, zero-g thrusters, phase dash & cloak
+- Tech_Pickups (53): energy cells, plasma ammo, nanite heals, data cores, credits, cyberware & rare artifacts
+- Aliens_Anomalies (54): alien bio chitters/roars, portals, gravity wells, stasis fields, time warps & 3 s anomaly loop
+- Stingers_Alerts (44): original D-Dorian mission complete/failed, boot chimes, hull breach & reactor alarms & boss horn
+- Ambience_Loops (14): 14 seamless 14-second circular stereo loops (starship bridge, engine core, deep space, cyber alley, cryo lab & more)
+
+Files and formats:
+- WAV: 44.1 kHz, 16-bit, stereo (for editing and highest quality).
+- OGG Vorbis: small files, ready for Godot, Unity, GameMaker and web.
+- Every sound is loudness-matched, starts on its first sample (no dead air) and peaks at or below -1 dBFS.
+
+Works with: Tested headless in Godot 4.7 (AudioStreamRandomizer .tres + CrispSciFi autoload). Standard WAV and OGG files import into Unity, Unreal, GameMaker, RPG Maker and web engines (not tested in those engines by us).
+
+Details:
+- 623 sounds across 12 folders (163 named sounds; 145 multi-take cues), 8.5 minutes of audio.
+- 18 seamless stereo loops: 14 ambience loops (14 s) + 4 gameplay loops (3 s).
+- Downloads: CrispSciFiSFX_Full.zip (77.30 MiB / 81.04 MB), OGG-only (7.06 MiB), 48 kHz/24-bit Masters (128.02 MiB) + sounds.csv & offline searchable CATALOG.html browser.
+- Tested headless in Godot 4.7 (CrispSciFi autoload + AudioStreamRandomizer .tres); Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); standard WAV/OGG import into other engines.
+
+Free sampler: The free Download demo on itch.io has 25 WAV + OGG sounds, plus a playable sci-fi browser soundboard.
 
 Licence: Use the sounds in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, layer, pitch or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the sounds themselves, on their own or as part of another sound library or asset pack, modified or not, and you may not claim them as your own original work in a sound library.
 
