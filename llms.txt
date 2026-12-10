@@ -55,6 +55,7 @@ Prices are in US dollars as listed on 10 December 2026; the store page always sh
 - [VFX sprite sheet player](https://anipixels.github.io/tools/vfx-player/): plays the 12 Crisp Juice sampler sprite sheets on a canvas with speed, loop, blend and background controls.
 - [SFX pitch & variation studio](https://anipixels.github.io/tools/sfx-pitch-studio/): tests random pitch jitter, semitone shift and volume spread on the 206 free sampler sounds with copyable Godot 4 & Unity snippets.
 - [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/): slices and previews the 12 Crisp Juice sampler sheets or any local PNG sprite sheet with origin crosshairs.
+- [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/): measures peak dBFS, RMS, head/tail dead air and loop-seam continuity on the 206 free sampler sounds or any local audio file.
 - [Anipixels Starter Vault & Store](https://payhip.com/Anipixels): 179 free curated commercial assets + Studio Pass on Payhip.
 
 ## How-to guides
@@ -79,6 +80,7 @@ Step-by-step guides with code that was run before publishing (Godot 4.7.2 headle
 - [How to build a pooled C# SoundBank and UI button audio system in Unity](https://anipixels.github.io/guides/unity-sfx-audio-manager-and-soundbank/): Define sound variations, pitch/volume jitter, and per-cue cooldowns inside a CrispSoundCue ScriptableObject, route triggers through a pre-allocated CrispSoundBank AudioSource pool with round-robin voice reuse, and attach CrispUiButtonAudio to check Selectable.IsInteractable() before playing hover or click cues.
 - [How to pool 2D sprite-sheet VFX and add hit-stop in Unity](https://anipixels.github.io/guides/unity-2d-vfx-sprite-sheet-pool/): Slice sprite sheets into ordered Sprite[] frames stepped cleanly inside CrispSpriteVfxPlayer, pre-warm a reusable Queue pool with CrispVfxPool2D so bursts never trigger garbage collection spikes, and pause gameplay briefly with a non-stacking CrispHitStop driven by Time.unscaledDeltaTime.
 - [How to add UI button juice and pause-safe panels in Unity](https://anipixels.github.io/guides/unity-ui-juice-tween-buttons/): Animate RectTransform.localScale using Time.unscaledDeltaTime inside CrispUiButtonJuice while checking Selectable.IsInteractable(), fade and pop menus smoothly with a pause-safe CrispPanelReveal on CanvasGroup, and trigger hover/click audio through a cooldown-gated bridge.
+- [How to build dynamic horror heartbeat, 3D creaks and tension loops in Godot 4](https://anipixels.github.io/guides/godot-4-horror-sfx-ambience-and-tension/): Drive a dynamic HorrorHeartbeat timer whose BPM and dB scale smoothly with danger intensity, place cooldown-gated random creaks in 3D space through ProximityCreak3D, and crossfade synchronized calm and dread stereo beds with HorrorAmbienceCrossfade using equal-power cos/sin gain curves.
 
 ## Free browser games (on itch.io)
 
