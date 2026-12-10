@@ -4,10 +4,10 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 9 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 10 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 24 packs below for $17.99 (the single prices add up to $149.76): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (10 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 24 packs below for $17.99 (the single prices add up to $147.76): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (10 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 
@@ -617,7 +617,7 @@ How it was made: Made with AI assistance: every icon is drawn by code (vector sh
 - Summary: Crisp PSX Cozy Cabin is a cozy PS1-style 3D prop pack: a little log cabin you can furnish and build, its kitchen, a pile of cozy clutter and an autumn yard full of pumpkins. 63 low-poly props share one crunchy 512 px texture atlas. It is not horror: warm wood, patchwork quilts, gingham curtains, a crackling fire and a sleeping cat. Every prop comes as .glb, .fbx and .obj, with a .blend and a Godot 4 demo with a PSX shader.
 - Contents: 63 low-poly 3D props in 5 categories, one 512 px texture atlas
 - Formats: .glb, .fbx, .obj, .blend, Godot 4 demo project with a PSX shader
-- Price: $4.99 on itch.io: https://anipixels.itch.io/crisp-psx-cozy-cabin ; direct by card on Payhip: https://payhip.com/b/9y1uU
+- Price: $2.99 on itch.io: https://anipixels.itch.io/crisp-psx-cozy-cabin ; direct by card on Payhip: https://payhip.com/b/9y1uU
 - Free sampler: 8 props: https://anipixels.itch.io/crisp-psx-cozy-cabin-free
 - In the Crisp Everything Bundle: yes
 
