@@ -7,7 +7,7 @@ Licence (the LICENSE.txt in every pack and sampler): use the files in any number
 Prices are in US dollars as listed on 10 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 24 packs below for $17.99 (the single prices add up to $147.76): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (10 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 24 packs below for $17.99 (the single prices add up to $145.76): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (10 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 
@@ -204,7 +204,7 @@ How it was made: Every sound is synthesised from scratch by code that was writte
 - Summary: Crisp Cozy is a library of 1,363 soft, cute sound effects for cozy games: farming and life sims, cafe and shop games, cat cafes, visual novels, decorating, casual puzzle and idle games. Interface sounds, everyday actions, character voices, footsteps, weather, seasons, magic, critters and 25 seamless stereo ambience loops. Every sound comes as WAV and OGG, is loudness-matched and is royalty-free for commercial use.
 - Contents: 1,363 sounds in 30 folders
 - Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis
-- Price: $7.99 on itch.io: https://anipixels.itch.io/crisp-cozy ; direct by card on Payhip: https://payhip.com/b/UWqOc
+- Price: $5.99 on itch.io: https://anipixels.itch.io/crisp-cozy ; direct by card on Payhip: https://payhip.com/b/UWqOc
 - Free sampler: 20 sounds, and a playable browser demo of the full pack: https://anipixels.itch.io/crisp-cozy-free
 - In the Crisp Everything Bundle: yes
 
