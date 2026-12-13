@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unity Footsteps, Ambience Crossfades &amp; Mixer Settings | Anipixels</title>
+<meta name="description" content="Implement cadence-gated surface footsteps, constant-power ambience crossfades and decibel AudioMixer settings sliders cleanly in Unity C#.">
+<link rel="canonical" href="https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anipixels">
+<meta property="og:title" content="Unity Footsteps, Ambience Crossfades &amp; Mixer Settings | Anipixels">
+<meta property="og:description" content="Implement cadence-gated surface footsteps, constant-power ambience crossfades and decibel AudioMixer settings sliders cleanly in Unity C#.">
+<meta property="og:url" content="https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/">
+<meta property="og:image" content="https://anipixels.github.io/assets/packs/crisp-cozy/cover.png">
+<meta property="og:image:width" content="630">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Crisp Cozy cover image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12141a">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/#article",
+   "headline": "How to build surface footsteps, ambience crossfades and volume settings in Unity",
+   "description": "Implement cadence-gated surface footsteps, constant-power ambience crossfades and decibel AudioMixer settings sliders cleanly in Unity C#.",
+   "url": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/",
+   "mainEntityOfPage": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/",
+   "image": [
+    "https://anipixels.github.io/assets/packs/crisp-cozy/cover.png"
+   ],
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "author": {
+    "@type": "Organization",
+    "name": "Anipixels",
+    "url": "https://anipixels.github.io/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Anipixels",
+    "url": "https://anipixels.github.io/"
+   },
+   "inLanguage": "en",
+   "proficiencyLevel": "Beginner"
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/#howto",
+   "name": "How to build surface footsteps, ambience crossfades and volume settings in Unity",
+   "description": "Map terrain surfaces to clip arrays inside SurfaceFootstepPlayer with speed-scaled cooldowns, crossfade two synchronized ambience sources using AmbienceCrossfader cosine/sine equal-power curves, and map UI sliders onto AudioMixer exposed decibel parameters through AudioVolumeSettings.",
+   "url": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/",
+   "image": "https://anipixels.github.io/assets/packs/crisp-cozy/cover.png",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Trigger terrain footsteps without repetition or double-steps",
+     "text": "Scale cadence from speedRatio and skip picking the same clip twice.",
+     "url": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/#footsteps"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Crossfade zone ambience cleanly at constant acoustic power",
+     "text": "Blend two looping AudioSources with cosine gain curves so mid-transition volume stays flat.",
+     "url": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/#crossfade"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Convert 0..1 slider values into safe AudioMixer decibels",
+     "text": "Clamp linear volume away from zero and map cleanly onto -80 dB to 0 dB.",
+     "url": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/#mixer"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Anipixels",
+     "item": "https://anipixels.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://anipixels.github.io/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to build surface footsteps, ambience crossfades and volume settings in Unity",
+     "item": "https://anipixels.github.io/guides/unity-footsteps-ambience-and-audio-mixer/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body style="--accent:#fdba8c">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="../../index.html"><img src="../../assets/favicon.svg" alt="" width="30" height="30">ANIPIXELS</a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../../index.html#packs">Packs</a></li>
+<li><a href="../../index.html#tools">Free tools</a></li>
+<li><a href="../../guides/index.html" aria-current="page">Guides</a></li>
+<li><a href="../../index.html#games">Games</a></li>
+<li><a href="../../index.html#about">About</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Anipixels</a></li><li><a href="../index.html">Guides</a></li><li aria-current="page">How to build surface footsteps, ambience crossfades and volume settings in Unity</li></ol></nav>
+<article class="guide">
+<span class="pill">Guide</span>
+<h1>How to build surface footsteps, ambience crossfades and volume settings in Unity</h1>
+<p class="guide-meta">Updated 13 Dec 2026. Compiled &amp; tested with .NET C#. By Anipixels.</p>
+<p class="pack-line"><strong>Pack for this guide:</strong> <a href="../../packs/crisp-cozy/index.html">Crisp Cozy</a> (<a class="ext" href="https://anipixels.itch.io/crisp-cozy-free" rel="noopener">free sampler on itch.io</a>). Also fits: <a href="../../packs/crisp-fantasy-sfx/index.html">Crisp Fantasy SFX</a>, <a href="../../packs/crisp-cozy-winter/index.html">Crisp Cozy Winter</a>, <a href="../../packs/crisp-ui/index.html">Crisp UI</a>.</p>
+<div class="card callout answer">
+<p><strong>Short answer:</strong> Map terrain surfaces to clip arrays inside <code>SurfaceFootstepPlayer</code> with speed-scaled cooldowns, crossfade two synchronized ambience sources using <code>AmbienceCrossfader</code> cosine/sine equal-power curves, and map UI sliders onto <code>AudioMixer</code> exposed decibel parameters through <code>AudioVolumeSettings</code>.</p>
+</div>
+
+<nav class="toc" aria-label="Steps">
+<h2>Steps</h2>
+<ol>
+<li><a href="#footsteps">Trigger terrain footsteps without repetition or double-steps</a></li>
+<li><a href="#crossfade">Crossfade zone ambience cleanly at constant acoustic power</a></li>
+<li><a href="#mixer">Convert 0..1 slider values into safe AudioMixer decibels</a></li>
+</ol>
+</nav>
+
+<section id="footsteps">
+<h2>1. Trigger terrain footsteps without repetition or double-steps</h2>
+<p class="code-label">SurfaceFootstepPlayer.cs</p>
+<pre><code>using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace Anipixels.Audio
+{
+    public enum SurfaceType { Grass, Stone, Wood, Snow, Water }
+
+    [Serializable]
+    public struct SurfaceFootstepSet
+    {
+        public SurfaceType surface;
+        public AudioClip[] clips;
+        public float volumeScale;
+    }
+
+    public class SurfaceFootstepPlayer : MonoBehaviour
+    {
+        [SerializeField] private SurfaceFootstepSet[] surfaceSets = Array.Empty&lt;SurfaceFootstepSet&gt;();
+        [SerializeField] private AudioSource stepSource = null;
+        [SerializeField, Range(0.15f, 1.0f)] private float walkInterval = 0.42f;
+        [SerializeField, Range(0.0f, 0.25f)] private float pitchJitter = 0.08f;
+
+        private readonly Dictionary&lt;SurfaceType, int&gt; _lastIndex = new();
+        private float _nextStepTime;
+
+        public void Configure(AudioSource source, SurfaceFootstepSet[] sets, float interval = 0.42f)
+        {
+            stepSource = source;
+            surfaceSets = sets ?? Array.Empty&lt;SurfaceFootstepSet&gt;();
+            walkInterval = Mathf.Max(0.1f, interval);
+        }
+
+        public AudioClip TryPlayStep(SurfaceType surface, float speedRatio = 1f)
+        {
+            if (stepSource == null || speedRatio &lt;= 0.05f) return null;
+            float interval = walkInterval / Mathf.Max(speedRatio, 0.25f);
+            if (Time.unscaledTime &lt; _nextStepTime) return null;
+
+            for (int i = 0; i &lt; surfaceSets.Length; i++)
+            {
+                if (surfaceSets[i].surface != surface) continue;
+                AudioClip clip = PickNoRepeat(surface, surfaceSets[i].clips);
+                if (clip == null) return null;
+
+                _nextStepTime = Time.unscaledTime + interval;
+                stepSource.pitch = 1f + UnityEngine.Random.Range(-pitchJitter, pitchJitter);
+                stepSource.PlayOneShot(clip, Mathf.Clamp01(surfaceSets[i].volumeScale &lt;= 0f ? 1f : surfaceSets[i].volumeScale));
+                return clip;
+            }
+            return null;
+        }
+
+        private AudioClip PickNoRepeat(SurfaceType surface, AudioClip[] clips)
+        {
+            if (clips == null || clips.Length == 0) return null;
+            if (clips.Length == 1) return clips[0];
+            _lastIndex.TryGetValue(surface, out int prev);
+            int idx = UnityEngine.Random.Range(0, clips.Length);
+            if (idx == prev) idx = (idx + 1) % clips.Length;
+            _lastIndex[surface] = idx;
+            return clips[idx];
+        }
+    }
+}</code></pre>
+<ul>
+<li>Gating steps by <code>walkInterval / speedRatio</code> keeps sprint and sneak footsteps realistic without spawning burst artifacts at frame hiccups.</li>
+<li>Adding <code>pitchJitter</code> breaks up short walks across tiled grass or dungeon stone.</li>
+</ul>
+</section>
+
+<section id="crossfade">
+<h2>2. Crossfade zone ambience cleanly at constant acoustic power</h2>
+<p class="code-label">AmbienceCrossfader.cs</p>
+<pre><code>using UnityEngine;
+
+namespace Anipixels.Audio
+{
+    public class AmbienceCrossfader : MonoBehaviour
+    {
+        [SerializeField] private AudioSource bedA = null;
+        [SerializeField] private AudioSource bedB = null;
+        [SerializeField] private float fadeDuration = 1.5f;
+        [SerializeField, Range(0.05f, 1f)] private float maxBedVolume = 0.8f;
+
+        private bool _usingA = true;
+        private float _blend = 1f;
+
+        public void BindSources(AudioSource a, AudioSource b, float duration = 1.5f, float maxVol = 0.8f)
+        {
+            bedA = a;
+            bedB = b;
+            fadeDuration = Mathf.Max(0.05f, duration);
+            maxBedVolume = Mathf.Clamp01(maxVol);
+        }
+
+        public void TransitionTo(AudioClip nextClip)
+        {
+            if (bedA == null || bedB == null || nextClip == null) return;
+            AudioSource target = _usingA ? bedB : bedA;
+            target.clip = nextClip;
+            target.loop = true;
+            if (!target.isPlaying) target.Play();
+            _usingA = !_usingA;
+            _blend = 0f;
+        }
+
+        public void Step(float deltaTime)
+        {
+            if (bedA == null || bedB == null) return;
+            if (_blend &lt; 1f)
+            {
+                _blend = Mathf.Clamp01(_blend + deltaTime / Mathf.Max(0.05f, fadeDuration));
+            }
+            float angle = _blend * (Mathf.PI * 0.5f);
+            float gainIn = Mathf.Cos((1f - _blend) * (Mathf.PI * 0.5f));
+            float gainOut = Mathf.Cos(angle);
+            bedA.volume = (_usingA ? gainIn : gainOut) * maxBedVolume;
+            bedB.volume = (_usingA ? gainOut : gainIn) * maxBedVolume;
+        }
+    }
+}</code></pre>
+<ul>
+<li>Linear fades drop combined power by -3 dB halfway through a doorway; cosine equal-power curves keep the room tone seamless.</li>
+<li>Inspect loop joins and peak loudness before import using our <a href="../../tools/audio-loop-checker/index.html">Audio Loop Checker</a>.</li>
+</ul>
+</section>
+
+<section id="mixer">
+<h2>3. Convert 0..1 slider values into safe AudioMixer decibels</h2>
+<p class="code-label">AudioVolumeSettings.cs</p>
+<pre><code>using UnityEngine;
+using UnityEngine.Audio;
+
+namespace Anipixels.Audio
+{
+    public class AudioVolumeSettings : MonoBehaviour
+    {
+        [SerializeField] private AudioMixer mixer = null;
+
+        public float Master { get; private set; } = 0.9f;
+        public float Sfx { get; private set; } = 0.85f;
+        public float Ambience { get; private set; } = 0.75f;
+        public float Ui { get; private set; } = 0.85f;
+
+        public void BindMixer(AudioMixer target) =&gt; mixer = target;
+
+        public static float LinearToDb(float linear)
+        {
+            float clamped = Mathf.Clamp(linear, 0.0001f, 1f);
+            return clamped &lt;= 0.00015f ? -80f : 20f * Mathf.Log10(clamped);
+        }
+
+        public void SetChannel(string exposedParam, float linear)
+        {
+            float safe = Mathf.Clamp01(linear);
+            switch (exposedParam)
+            {
+                case "MasterVol": Master = safe; break;
+                case "SfxVol": Sfx = safe; break;
+                case "AmbienceVol": Ambience = safe; break;
+                case "UiVol": Ui = safe; break;
+            }
+            mixer?.SetFloat(exposedParam, LinearToDb(safe));
+        }
+
+        public void ApplyAll()
+        {
+            SetChannel("MasterVol", Master);
+            SetChannel("SfxVol", Sfx);
+            SetChannel("AmbienceVol", Ambience);
+            SetChannel("UiVol", Ui);
+        }
+    }
+}</code></pre>
+<p>Using <code>20 * Mathf.Log10(clamped)</code> turns raw 0..1 UI slider movement into smooth perceptual loudness steps across <a href="../../packs/crisp-cozy/index.html">Crisp Cozy</a> and <a href="../../packs/crisp-ui/index.html">Crisp UI</a> buses.</p>
+</section>
+
+<section id="tested">
+<h2>How this was tested</h2>
+<p>Compiled all three C# classes under <code>.NET 8 (net8.0)</code> with <code>TreatWarningsAsErrors=true</code> against a Unity audio test harness: verified 0.40 s walk cadence gating and zero immediate repeat on grass steps, surface swaps to stone, cosine equal-power sum (~1.0) at 50% crossfade, and <code>0.5 -&gt; -6.02 dB</code> / <code>0.0 -&gt; -80 dB</code> AudioMixer mapping.</p>
+</section>
+
+<section id="free-assets" aria-label="Free assets to try">
+<div class="card callout">
+<h2>Free assets to try</h2>
+<p><strong>Crisp Cozy Free, Crisp Fantasy SFX &amp; Crisp Cozy Winter Free</strong>: footsteps on grass, wood, stone and snow plus seamless stereo ambience loops. <a class="ext" href="https://anipixels.itch.io/crisp-cozy-free" rel="noopener">Download Crisp Cozy Free</a> or <a class="ext" href="https://anipixels.itch.io/crisp-cozy-winter-free" rel="noopener">Download Crisp Cozy Winter Free</a>.</p>
+<p>Get full multi-surface audio libraries in <a href="../../packs/crisp-cozy/index.html">Crisp Cozy</a> ($5.99), <a href="../../packs/crisp-fantasy-sfx/index.html">Crisp Fantasy SFX</a> ($6.99), <a href="../../packs/crisp-cozy-winter/index.html">Crisp Cozy Winter</a> ($4.99), and <a href="../../packs/crisp-ui/index.html">Crisp UI</a> ($4.99). Claude (an AI assistant) designed everything in this pack (clean procedural audio DSP). All 24 Crisp packs are also in the <a class="ext" href="https://itch.io/s/203391/crisp-everything-bundle" rel="noopener">Crisp Everything Bundle</a> for $17.99.</p>
+</div>
+</section>
+
+<section>
+<h2>More guides</h2>
+<ul>
+<li><a href="../unity-sfx-audio-manager-and-soundbank/index.html">How to build a pooled C# SoundBank and UI button audio system in Unity</a></li>
+<li><a href="../godot-4-cozy-sfx-and-ambience/index.html">How to add footsteps, ambience loops and pitch-varied SFX in Godot 4</a></li>
+</ul>
+<p><a href="../index.html">All guides</a></p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="cols">
+<div>
+<h2>How these are made</h2>
+<p>Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.</p>
+</div>
+<div>
+<h2>Licence for the sampler files on this site</h2>
+<p>The free sampler files used on this site may be used in any number of commercial and non-commercial projects, modified freely, and credit is not required. They may not be resold, redistributed or given away as files, on their own or inside another asset pack, sound library, UI kit or template. <a href="../../index.html#licence">Full licence texts</a>.</p>
+</div>
+</div>
+<p><a href="../../packs/compare/index.html">Which Crisp pack do I need?</a> Every pack by job, with contents, formats, engines, prices and free samplers.</p>
+<p>Anipixels sells its packs on itch.io and, for a direct card checkout, on Payhip: the same packs at the same price.
+Prices are in US dollars as listed on 10 December 2026; the store page always shows the current price.
+This site makes no external requests and uses no cookies, analytics or trackers.</p>
+</div>
+</footer>
+</body>
+</html>

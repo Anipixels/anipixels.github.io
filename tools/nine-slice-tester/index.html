@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9-Slice UI Panel &amp; Margin Tester - Godot &amp; Unity Tool | Anipixels</title>
+<meta name="description" content="Free browser 9-slice margin editor &amp; UI panel tester: adjust top, right, bottom, left slice lines live and export Godot 4 StyleBoxTexture, Unity or CSS.">
+<link rel="canonical" href="https://anipixels.github.io/tools/nine-slice-tester/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anipixels">
+<meta property="og:title" content="9-Slice UI Panel &amp; Margin Tester - Godot &amp; Unity Tool | Anipixels">
+<meta property="og:description" content="Free browser 9-slice margin editor &amp; UI panel tester: adjust top, right, bottom, left slice lines live and export Godot 4 StyleBoxTexture, Unity or CSS.">
+<meta property="og:url" content="https://anipixels.github.io/tools/nine-slice-tester/">
+<meta property="og:image" content="https://anipixels.github.io/assets/packs/crisp-quest/cover.png">
+<meta property="og:image:width" content="630">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Crisp Quest cover image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12141a">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://anipixels.github.io/tools/nine-slice-tester/#app",
+   "name": "Anipixels 9-slice UI panel and margin tester",
+   "url": "https://anipixels.github.io/tools/nine-slice-tester/",
+   "description": "Free browser 9-slice margin editor & UI panel tester: adjust top, right, bottom, left slice lines live and export Godot 4 StyleBoxTexture, Unity or CSS.",
+   "applicationCategory": "DesignApplication",
+   "operatingSystem": "Any (runs in a web browser)",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "inLanguage": "en",
+   "image": "https://anipixels.github.io/assets/packs/crisp-quest/cover.png",
+   "featureList": [
+    "Adjust top, right, bottom and left 9-slice margins visually",
+    "Preview live 9-slice scaling on custom local PNGs or UI kit presets",
+    "Export Godot 4 StyleBoxTexture, Unity Sprite.Create and CSS border-image snippets"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "creator": {
+    "@type": "Organization",
+    "name": "Anipixels",
+    "url": "https://anipixels.github.io/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Anipixels",
+     "item": "https://anipixels.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Anipixels 9-slice UI panel and margin tester",
+     "item": "https://anipixels.github.io/tools/nine-slice-tester/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="../../index.html"><img src="../../assets/favicon.svg" alt="" width="30" height="30">ANIPIXELS</a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../../index.html#packs">Packs</a></li>
+<li><a href="../../index.html#tools" aria-current="page">Free tools</a></li>
+<li><a href="../../guides/index.html">Guides</a></li>
+<li><a href="../../index.html#games">Games</a></li>
+<li><a href="../../index.html#about">About</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Anipixels</a></li><li><a href="../../index.html#tools">Free tools</a></li><li aria-current="page">9-slice UI panel &amp; margin tester</li></ol></nav>
+<div class="tool-head">
+<span class="pill">Free tool</span>
+<h1>9-slice UI panel &amp; margin tester</h1>
+<p class="lead">Inspect and tweak top, right, bottom and left 9-slice border margins live on bundled UI panels or drop your own PNG sprite &mdash; then copy ready Godot 4 <code>StyleBoxTexture</code>, Unity <code>Sprite.Create</code>, or CSS <code>border-image</code> code (100% in-browser).</p>
+<p class="pack-line"><strong>Includes sampler panels from:</strong> <a href="../../packs/crisp-kit/index.html">Crisp Kit</a>, <a href="../../packs/crisp-cute/index.html">Crisp Cute</a>, <a href="../../packs/crisp-pixel/index.html">Crisp Pixel</a>, <a href="../../packs/crisp-quest/index.html">Crisp Quest</a>.</p>
+</div>
+
+<div class="panel" id="ns-drop" aria-label="Panel and margin configuration">
+<div class="controls">
+<label class="field" style="flex:1 1 240px"><span>Free UI preset</span><select id="ns-preset"></select></label>
+<label class="field" style="flex:1 1 220px"><span>Or drop / pick local PNG</span><input type="file" id="ns-file" accept="image/png,image/webp,image/gif"></label>
+<label class="field"><span>Export target</span><select id="ns-engine"><option value="godot" selected>Godot 4 StyleBoxTexture</option><option value="unity">Unity Sprite.Create</option><option value="css">CSS border-image</option></select></label>
+</div>
+<div class="controls" style="margin-top:10px">
+<label class="field"><span>Top (px)</span><input type="number" id="ns-top" min="0" max="512" value="24" style="width:74px"></label>
+<label class="field"><span>Right (px)</span><input type="number" id="ns-right" min="0" max="512" value="24" style="width:74px"></label>
+<label class="field"><span>Bottom (px)</span><input type="number" id="ns-bottom" min="0" max="512" value="24" style="width:74px"></label>
+<label class="field"><span>Left (px)</span><input type="number" id="ns-left" min="0" max="512" value="24" style="width:74px"></label>
+<label class="check"><input type="checkbox" id="ns-sym"> Sync T/R/B/L</label>
+<label class="check"><input type="checkbox" id="ns-pixel"> Nearest pixel</label>
+<label class="check"><input type="checkbox" id="ns-tile"> Tile edges</label>
+</div>
+<div class="controls" style="margin-top:10px">
+<div class="field" style="flex:1 1 150px"><span><label for="ns-w">Target width</label> <output id="ns-w-out" for="ns-w">320 px</output></span><input type="range" id="ns-w" min="64" max="440" value="320"></div>
+<div class="field" style="flex:1 1 150px"><span><label for="ns-h">Target height</label> <output id="ns-h-out" for="ns-h">160 px</output></span><input type="range" id="ns-h" min="40" max="260" value="160"></div>
+<label class="field"><span>Zoom</span><select id="ns-zoom"><option value="1" selected>1x</option><option value="2">2x</option><option value="3">3x</option></select></label>
+<label class="field"><span>Backdrop</span><select id="ns-bg"><option value="dark" selected>Dark</option><option value="cozy">Cozy</option><option value="light">Light</option><option value="checker">Checker</option></select></label>
+<label class="check"><input type="checkbox" id="ns-showlabel" checked> Preview label</label>
+<label class="field" style="flex:1 1 130px"><span>Label text</span><input type="text" id="ns-labeltext" value="Quest Log" maxlength="24"></label>
+</div>
+<p class="status small" id="ns-meta" style="margin:8px 0 0"></p>
+</div>
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:14px">
+<div class="panel"><h2 style="font-size:1.05rem;margin-top:0">Source margins (Cyan = T/B, Amber = L/R)</h2><canvas id="ns-src" width="380" height="260" style="width:100%;height:auto;border-radius:8px;display:block"></canvas></div>
+<div class="panel"><h2 style="font-size:1.05rem;margin-top:0">Live 9-slice preview</h2><canvas id="ns-dst" width="480" height="300" style="width:100%;height:auto;border-radius:8px;display:block"></canvas></div>
+</div>
+
+<div class="panel" style="margin-top:14px">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+<h2 style="font-size:1.05rem;margin:0">Engine export snippet</h2>
+<button type="button" class="btn btn-ghost" id="ns-copy">Copy snippet</button>
+</div>
+<pre><code id="ns-code"></code></pre>
+</div>
+
+<div class="card callout" style="margin-top:16px">
+<h3>Get all Crisp UI kits &amp; Icons in one bundle</h3>
+<p class="muted" style="margin:6px 0 12px">Grab <a class="ext" href="https://itch.io/s/229393/crisp-complete-ui-icons-bundle" rel="noopener">Crisp Complete UI &amp; Icons Bundle</a>, the full 24-pack <a class="ext" href="https://itch.io/s/203391/crisp-everything-bundle" rel="noopener">Crisp Everything Bundle</a>, or start with our free 179-asset Starter Vault on Payhip.</p>
+<a class="btn btn-primary ext" href="https://payhip.com/Anipixels" rel="noopener">Get Free Starter Vault on Payhip</a>
+</div>
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="cols">
+<div>
+<h2>How these are made</h2>
+<p>Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.</p>
+</div>
+<div>
+<h2>Licence for the sampler files on this site</h2>
+<p>The free sampler files used on this site may be used in any number of commercial and non-commercial projects, modified freely, and credit is not required. They may not be resold, redistributed or given away as files, on their own or inside another asset pack, sound library, UI kit or template. <a href="../../index.html#licence">Full licence texts</a>.</p>
+</div>
+</div>
+<p><a href="../../packs/compare/index.html">Which Crisp pack do I need?</a> Every pack by job, with contents, formats, engines, prices and free samplers.</p>
+<p>Anipixels sells its packs on itch.io and, for a direct card checkout, on Payhip: the same packs at the same price.
+Prices are in US dollars as listed on 10 December 2026; the store page always shows the current price.
+This site makes no external requests and uses no cookies, analytics or trackers.</p>
+</div>
+</footer>
+<script src="data.js"></script>
+<script src="tester.js"></script>
+</body>
+</html>
