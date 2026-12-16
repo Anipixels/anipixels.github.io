@@ -4,10 +4,10 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 10 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 16 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 24 packs below for $17.99 (the single prices add up to $145.76): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (10 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 25 packs below for $19.99 (the single prices add up to $152.75): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (11 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
 
 ## Crisp UI
 
@@ -1151,6 +1151,50 @@ Details:
 - Tested headless in Godot 4.7 (CrispSciFi autoload + AudioStreamRandomizer .tres); Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); standard WAV/OGG import into other engines.
 
 Free sampler: The free Download demo on itch.io has 25 WAV + OGG sounds, plus a playable sci-fi browser soundboard.
+
+Licence: Use the sounds in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, layer, pitch or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the sounds themselves, on their own or as part of another sound library or asset pack, modified or not, and you may not claim them as your own original work in a sound library.
+
+How it was made: Every sound is synthesised from scratch by code that was written with Claude, an AI assistant. No recorded samples and no AI audio-generation models were used.
+
+## Crisp Horror SFX
+
+- Page: https://anipixels.github.io/packs/crisp-horror-sfx/
+- Kind: Sound effects pack
+- Summary: Crisp Horror SFX is a complete library of 604 procedural dark, analog & survival-horror sound effects for indie horror, psychological thriller, PSX-style and mystery games across 12 folders — plus 14 seamless 14-second stereo ambience loops, 48 kHz/24-bit WAV masters, 44.1/16 WAV + OGG, sounds.csv, and a tested Godot 4 sound bank.
+- Contents: 604 sounds in 12 folders
+- Formats: WAV (44.1 kHz, 16-bit, stereo) and OGG Vorbis
+- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-horror-sfx
+- Free sample: 26 sounds as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-horror-sfx
+- In the Crisp Everything Bundle: yes
+
+What is included:
+- Horror_UI_Menus (63): C-Phrygian dread confirms/cancels, bone hovers, typewriter save keys, cursed equips & whispers
+- Heartbeat_Tension (45): slow & panic heartbeats (+ 3 s loop), sanity warps, tinnitus ear rings, gasps & drone swells
+- Risers_Stingers (44): short & long bowed risers, jumpscare slams, threat stings, church bells, braams & game over tolls
+- Doors_Creaks (50): stick-slip wood creaks, iron gate screeches, crypt stone slides, padlocks, chains & slams
+- Footsteps_Movement (62): creaky floorboards, echoing stone, puddles, bone/gravel crunches, metal grates, drags & falls
+- Creatures_Monsters (51): stalker growls, screeches, zombie groans, beast roars, shadow hisses, stomps & 3 s breath loop
+- Paranormal_Ghosts (54): ghost wails, three phantom knocks, whispers, cold spots, poltergeist rattles, EVP & 3 s haunt loop
+- Radio_VHS_Analog (58): VHS decks, VCR rewind, CRT degauss, radio static, emergency tones, tape warbles, Geiger & 3 s hum
+- Gore_Impacts (58): bone snaps, flesh hits, blunt thuds, blade slashes, crowbars, shattering glass, bear traps & drops
+- Items_Puzzles (60): flashlight clicks/flickers, iron keys, matches, zippo lighters, safe dials, fuses & cursed music box
+- Weather_World (45): thunder cracks, eaves wind, window rain taps, dripping pipes, fluorescent buzz & grandfather clock
+- Ambience_Loops (14): 14 seamless 14-second circular stereo loops (abandoned asylum, attic, graveyard, flooded basement, boiler room & more)
+
+Files and formats:
+- WAV: 44.1 kHz, 16-bit, stereo (for editing and highest quality).
+- OGG Vorbis: small files, ready for Godot, Unity, GameMaker and web.
+- Every sound is loudness-matched, starts on its first sample (no dead air) and peaks at or below -1 dBFS.
+
+Works with: Tested headless in Godot 4.7 (AudioStreamRandomizer .tres + CrispHorror autoload). Standard WAV and OGG files import into Unity, Unreal, GameMaker, RPG Maker and web engines (not tested in those engines by us).
+
+Details:
+- 604 sounds across 12 folders (155 named sounds; 137 multi-take cues), 9.7 minutes of audio.
+- 18 seamless stereo loops: 14 ambience loops (14 s) + 4 gameplay loops (3 s).
+- Downloads: CrispHorrorSFX_Full.zip (91.66 MB), OGG-only (7.87 MB), 48 kHz/24-bit Masters (154.05 MB) + sounds.csv & offline searchable CATALOG.html browser.
+- Tested headless in Godot 4.7 (CrispHorror autoload + AudioStreamRandomizer .tres); Unity C# starter script (Unity/CrispSoundBank.cs, written for Unity 2021.3+ / Unity 6 — not compiled or tested inside the Unity editor); standard WAV/OGG import into other engines.
+
+Free sampler: The free Download demo on itch.io has 26 WAV + OGG sounds, plus a playable horror browser soundboard.
 
 Licence: Use the sounds in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, layer, pitch or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the sounds themselves, on their own or as part of another sound library or asset pack, modified or not, and you may not claim them as your own original work in a sound library.
 
