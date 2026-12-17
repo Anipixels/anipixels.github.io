@@ -271,6 +271,11 @@
 <li><a href="tools/sprite-sheet-inspector/index.html">Inspect sprite sheet grids, FPS &amp; frame slicing</a></li>
 <li><a href="tools/audio-loop-checker/index.html">Check peak dBFS, dead air &amp; loop seams in browser</a></li>
 <li><a href="tools/nine-slice-tester/index.html">Inspect 9-slice borders &amp; export Godot / Unity / CSS</a></li>
+<li><a href="tools/juice-hitstop-sandbox/index.html">Tune 2D hitstop, trauma shake, squash &amp; knockback</a></li>
+<li><a href="tools/audio-lufs-seam-checker/index.html">Measure EBU R128 LUFS, True Peak &amp; crossfade seams</a></li>
+<li><a href="tools/pixel-dialog-box-generator/index.html">Design pixel dialogue boxes, typewriter &amp; blips</a></li>
+<li><a href="tools/ui-contrast-colorblind-checker/index.html">Check WCAG 2.1 contrast &amp; colorblind HUD readability</a></li>
+<li><a href="tools/rpg-loot-drop-simulator/index.html">Simulate 10,000-roll RPG loot tables &amp; pity curves</a></li>
 </ul>
 </div>
 <div class="quick-guides">
@@ -297,6 +302,11 @@
 <li><a href="guides/godot-4-horror-sfx-ambience-and-tension/index.html">Godot 4: horror heartbeat, 3D creaks and tension loops</a></li>
 <li><a href="guides/godot-4-rpg-inventory-and-save-system/index.html">Godot 4: RPG inventory grid, loot table and JSON saves</a></li>
 <li><a href="guides/unity-footsteps-ambience-and-audio-mixer/index.html">Unity (C#): footsteps, ambience crossfades and AudioMixer</a></li>
+<li><a href="guides/godot-4-hitstop-screen-shake-and-knockback/index.html">Godot 4: hitstop, trauma shake, squash &amp; knockback</a></li>
+<li><a href="guides/game-audio-lufs-loudness-and-seamless-loops/index.html">Godot 4: LUFS loudness QA &amp; seamless loop crossfades</a></li>
+<li><a href="guides/godot-4-pixel-art-dialogue-box-and-typewriter/index.html">Godot 4: pixel dialogue box, portrait &amp; voice blips</a></li>
+<li><a href="guides/game-ui-wcag-contrast-and-colorblind-design/index.html">Godot 4: WCAG 2.1 UI contrast &amp; colorblind shader</a></li>
+<li><a href="guides/godot-4-weighted-loot-table-and-pity-system/index.html">Godot 4: weighted loot table &amp; soft/hard pity</a></li>
 </ul>
 </div>
 </section>
@@ -710,7 +720,7 @@ Not sure which one you need? <a href="packs/compare/index.html">Which Crisp pack
 
 <section id="tools">
 <h2>Free tools</h2>
-<p class="muted">Seven small browser tools built only from the free sampler files (and your own local files). No sign-up, nothing is uploaded.</p>
+<p class="muted">12 small browser tools built only from the free sampler files (and your own local files). No sign-up, nothing is uploaded.</p>
 <ul class="grid grid-3" style="list-style:none;padding:0;margin:0">
 <li class="card tool-card">
 <h3>UI sound board</h3>
@@ -746,6 +756,31 @@ Not sure which one you need? <a href="packs/compare/index.html">Which Crisp pack
 <h3>9-slice UI panel &amp; margin tester</h3>
 <p>Inspect &amp; adjust 9-slice border lines on UI panels or any local PNG, with live resize &amp; Godot 4 / Unity / CSS code export.</p>
 <a class="btn btn-ghost" href="tools/nine-slice-tester/index.html">Open the 9-slice UI panel &amp; margin tester</a>
+</li>
+<li class="card tool-card">
+<h3>2D juice &amp; hitstop sandbox</h3>
+<p>Tweak hitstop ms, trauma camera shake, squash &amp; stretch, hit-flash and knockback on a live canvas, with Godot 4 &amp; Unity C# code.</p>
+<a class="btn btn-ghost" href="tools/juice-hitstop-sandbox/index.html">Open the 2D juice &amp; hitstop sandbox</a>
+</li>
+<li class="card tool-card">
+<h3>Audio LUFS &amp; loop-seam checker</h3>
+<p>Measure EBU R128 integrated LUFS, True Peak dBTP, LRA, sample-level loop joins &amp; crossfade advice on 232 sampler sounds or local WAV/OGG/MP3.</p>
+<a class="btn btn-ghost" href="tools/audio-lufs-seam-checker/index.html">Open the Audio LUFS &amp; loop-seam checker</a>
+</li>
+<li class="card tool-card">
+<h3>Pixel dialog box generator</h3>
+<p>Design pixel-art RPG dialogue boxes with 9-slice themes, portrait icons, typewriter pacing, text blips &amp; Godot 4 / CSS / Ren&#x27;Py export.</p>
+<a class="btn btn-ghost" href="tools/pixel-dialog-box-generator/index.html">Open the Pixel dialog box generator</a>
+</li>
+<li class="card tool-card">
+<h3>UI contrast &amp; colorblind checker</h3>
+<p>Check WCAG 2.1 AA/AAA text contrast and preview Protanopia, Deuteranopia, Tritanopia &amp; Achromatopsia on a live game HUD.</p>
+<a class="btn btn-ghost" href="tools/ui-contrast-colorblind-checker/index.html">Open the UI contrast &amp; colorblind checker</a>
+</li>
+<li class="card tool-card">
+<h3>RPG loot drop simulator</h3>
+<p>Edit weighted loot tables, run 10,000-roll Monte Carlo checks, plot soft/hard pity curves &amp; export Godot 4 / Unity C# drop tables.</p>
+<a class="btn btn-ghost" href="tools/rpg-loot-drop-simulator/index.html">Open the RPG loot drop simulator</a>
 </li>
 </ul>
 <div class="card callout" style="margin-top:16px">
@@ -863,6 +898,31 @@ Not sure which one you need? <a href="packs/compare/index.html">Which Crisp pack
 <h3><a href="guides/unity-footsteps-ambience-and-audio-mixer/index.html">How to build surface footsteps, ambience crossfades and volume settings in Unity</a></h3>
 <p>Cooldown-gated terrain footsteps with no-repeat clips, equal-power dual ambience crossfades, and -80 dB AudioMixer sliders.</p>
 <p class="small">Compiled &amp; tested with .NET C#. Updated 13 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/godot-4-hitstop-screen-shake-and-knockback/index.html">How to add hitstop, screen shake, squash and knockback in Godot 4</a></h3>
+<p>Non-stacking hitstop freeze frames, squared-trauma Camera2D shake, white hit-flash, squash-and-stretch and knockback.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/game-audio-lufs-loudness-and-seamless-loops/index.html">How to measure LUFS loudness and make seamless audio loops in Godot 4</a></h3>
+<p>K-weighted integrated LUFS measurement, loop-seam click detection, and equal-power dual-player loop crossfades.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/godot-4-pixel-art-dialogue-box-and-typewriter/index.html">How to build a pixel-art dialogue box with typewriter and blips in Godot 4</a></h3>
+<p>Integer-snapped 9-slice dialogue box, portrait slot, auto-sizing speaker plate, punctuation pauses and character blips.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/game-ui-wcag-contrast-and-colorblind-design/index.html">How to test WCAG contrast and colorblind readability in Godot 4 UI</a></h3>
+<p>WCAG 2.1 AA/AAA contrast math, accessible HUD theme styling, and a live Protan/Deutan/Tritan/Mono debug shader.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/godot-4-weighted-loot-table-and-pity-system/index.html">How to build a weighted RPG loot table with soft and hard pity in Godot 4</a></h3>
+<p>Typed loot entry resources, seeded weighted RNG, soft-pity escalation, and a hard-pity dry-streak guarantee.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
 </li>
 </ul>
 </section>
