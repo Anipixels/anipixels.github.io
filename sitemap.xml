@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://anipixels.github.io/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://anipixels.github.io/packs/crisp-ui/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://anipixels.github.io/packs/crisp-ui/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-puzzle/</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://anipixels.github.io/packs/crisp-jingles/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://anipixels.github.io/packs/crisp-jingles/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-cards/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-cozy/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-cozy-life/</loc><lastmod>2026-12-16</lastmod></url>
@@ -11,7 +11,7 @@
 <url><loc>https://anipixels.github.io/packs/crisp-kit/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-quest/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-pixel/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://anipixels.github.io/packs/crisp-cute/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://anipixels.github.io/packs/crisp-cute/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-icons/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-psx-cozy-cabin/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://anipixels.github.io/packs/crisp-cute-vn/</loc><lastmod>2026-12-16</lastmod></url>
@@ -39,6 +39,11 @@
 <url><loc>https://anipixels.github.io/tools/pixel-dialog-box-generator/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/tools/ui-contrast-colorblind-checker/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/tools/rpg-loot-drop-simulator/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/tools/rpg-stat-xp-calculator/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/tools/sprite-atlas-slicer/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/tools/game-palette-generator/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/tools/bpm-loop-calculator/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/tools/camera-shake-previewer/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/guides/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/guides/godot-4-ui-sound-effects/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://anipixels.github.io/guides/renpy-gui-customization/</loc><lastmod>2026-12-16</lastmod></url>
@@ -66,4 +71,9 @@
 <url><loc>https://anipixels.github.io/guides/godot-4-pixel-art-dialogue-box-and-typewriter/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/guides/game-ui-wcag-contrast-and-colorblind-design/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://anipixels.github.io/guides/godot-4-weighted-loot-table-and-pity-system/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/guides/godot-4-rpg-xp-curves-and-stat-scaling/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/guides/game-art-hue-shifting-and-color-ramps/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/guides/game-music-bpm-loop-points-and-bar-math/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://anipixels.github.io/guides/godot-4-2d-camera-deadzone-lookahead-and-shake/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

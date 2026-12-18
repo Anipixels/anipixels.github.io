@@ -276,6 +276,11 @@
 <li><a href="tools/pixel-dialog-box-generator/index.html">Design pixel dialogue boxes, typewriter &amp; blips</a></li>
 <li><a href="tools/ui-contrast-colorblind-checker/index.html">Check WCAG 2.1 contrast &amp; colorblind HUD readability</a></li>
 <li><a href="tools/rpg-loot-drop-simulator/index.html">Simulate 10,000-roll RPG loot tables &amp; pity curves</a></li>
+<li><a href="tools/rpg-stat-xp-calculator/index.html">Model RPG XP curves, soft caps &amp; stat scaling</a></li>
+<li><a href="tools/sprite-atlas-slicer/index.html">Check sprite atlas padding, extrusion &amp; pixel bleed</a></li>
+<li><a href="tools/game-palette-generator/index.html">Generate hue-shifted color ramps &amp; .gpl palettes</a></li>
+<li><a href="tools/bpm-loop-calculator/index.html">Calculate BPM loop lengths, samples &amp; bar cues</a></li>
+<li><a href="tools/camera-shake-previewer/index.html">Preview 2D camera deadzone, lookahead &amp; trauma shake</a></li>
 </ul>
 </div>
 <div class="quick-guides">
@@ -307,6 +312,11 @@
 <li><a href="guides/godot-4-pixel-art-dialogue-box-and-typewriter/index.html">Godot 4: pixel dialogue box, portrait &amp; voice blips</a></li>
 <li><a href="guides/game-ui-wcag-contrast-and-colorblind-design/index.html">Godot 4: WCAG 2.1 UI contrast &amp; colorblind shader</a></li>
 <li><a href="guides/godot-4-weighted-loot-table-and-pity-system/index.html">Godot 4: weighted loot table &amp; soft/hard pity</a></li>
+<li><a href="guides/godot-4-rpg-xp-curves-and-stat-scaling/index.html">Godot 4: RPG XP curves, soft caps &amp; stat scaling</a></li>
+<li><a href="guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/index.html">Godot 4: sprite atlas padding, extrusion &amp; bleed fix</a></li>
+<li><a href="guides/game-art-hue-shifting-and-color-ramps/index.html">Godot 4: hue-shifted color ramps &amp; palette shader</a></li>
+<li><a href="guides/game-music-bpm-loop-points-and-bar-math/index.html">Godot 4: BPM loop lengths, samples &amp; bar sync</a></li>
+<li><a href="guides/godot-4-2d-camera-deadzone-lookahead-and-shake/index.html">Godot 4: 2D camera deadzone, lookahead &amp; pixel snap</a></li>
 </ul>
 </div>
 </section>
@@ -720,7 +730,7 @@ Not sure which one you need? <a href="packs/compare/index.html">Which Crisp pack
 
 <section id="tools">
 <h2>Free tools</h2>
-<p class="muted">12 small browser tools built only from the free sampler files (and your own local files). No sign-up, nothing is uploaded.</p>
+<p class="muted">17 small browser tools built only from the free sampler files (and your own local files). No sign-up, nothing is uploaded.</p>
 <ul class="grid grid-3" style="list-style:none;padding:0;margin:0">
 <li class="card tool-card">
 <h3>UI sound board</h3>
@@ -781,6 +791,31 @@ Not sure which one you need? <a href="packs/compare/index.html">Which Crisp pack
 <h3>RPG loot drop simulator</h3>
 <p>Edit weighted loot tables, run 10,000-roll Monte Carlo checks, plot soft/hard pity curves &amp; export Godot 4 / Unity C# drop tables.</p>
 <a class="btn btn-ghost" href="tools/rpg-loot-drop-simulator/index.html">Open the RPG loot drop simulator</a>
+</li>
+<li class="card tool-card">
+<h3>RPG stat &amp; XP curve calculator</h3>
+<p>Model linear, polynomial, exponential &amp; soft-cap XP curves with live level milestone tables and Godot 4 / Unity C# code export.</p>
+<a class="btn btn-ghost" href="tools/rpg-stat-xp-calculator/index.html">Open the RPG stat &amp; XP curve calculator</a>
+</li>
+<li class="card tool-card">
+<h3>Sprite atlas slicer &amp; padding checker</h3>
+<p>Slice sprite sheets with margin, spacing &amp; 1-4px extrusion padding preview, detect subpixel bleed seams &amp; export Godot 4 / Unity slices.</p>
+<a class="btn btn-ghost" href="tools/sprite-atlas-slicer/index.html">Open the Sprite atlas slicer &amp; padding checker</a>
+</li>
+<li class="card tool-card">
+<h3>Game color palette &amp; ramp generator</h3>
+<p>Generate hue-shifted shadow/highlight color ramps, preview pixel-art quantization, download .hex / .gpl files &amp; export Godot 4 Color arrays.</p>
+<a class="btn btn-ghost" href="tools/game-palette-generator/index.html">Open the Game color palette &amp; ramp generator</a>
+</li>
+<li class="card tool-card">
+<h3>BPM &amp; seamless loop bar calculator</h3>
+<p>Convert BPM, time signature &amp; bar counts to exact ms, 44.1kHz/48kHz samples, tail-wrap cue points &amp; WebAudio click + Godot 4 / Unity code.</p>
+<a class="btn btn-ghost" href="tools/bpm-loop-calculator/index.html">Open the BPM &amp; seamless loop bar calculator</a>
+</li>
+<li class="card tool-card">
+<h3>2D camera shake &amp; framing previewer</h3>
+<p>Preview camera deadzone, velocity lookahead, pixel-snap clamping &amp; squared-trauma shake across 16:9 / 960x640 / pixel viewports + Godot 4 / Unity C#.</p>
+<a class="btn btn-ghost" href="tools/camera-shake-previewer/index.html">Open the 2D camera shake &amp; framing previewer</a>
 </li>
 </ul>
 <div class="card callout" style="margin-top:16px">
@@ -922,6 +957,31 @@ Not sure which one you need? <a href="packs/compare/index.html">Which Crisp pack
 <li class="card tool-card">
 <h3><a href="guides/godot-4-weighted-loot-table-and-pity-system/index.html">How to build a weighted RPG loot table with soft and hard pity in Godot 4</a></h3>
 <p>Typed loot entry resources, seeded weighted RNG, soft-pity escalation, and a hard-pity dry-streak guarantee.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/godot-4-rpg-xp-curves-and-stat-scaling/index.html">How to balance RPG XP curves and stat scaling in Godot 4</a></h3>
+<p>Resource-backed linear, polynomial, exponential and soft-cap XP curves, multi-level XP overflow, and diminishing-return stats.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/index.html">How to fix sprite atlas pixel bleeding with padding and extrusion in Godot 4</a></h3>
+<p>Detect zero-spacing seam risks, extrude 1px cell borders outward, and slice AtlasTexture regions with filter_clip.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/game-art-hue-shifting-and-color-ramps/index.html">How to build hue-shifted color ramps and a palette shader in Godot 4</a></h3>
+<p>Hue-shifted shadow/highlight color ramps, .gpl GIMP/Aseprite palette export, and a perceptual canvas_item quantize shader.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/game-music-bpm-loop-points-and-bar-math/index.html">How to calculate BPM loop lengths and sync music bars in Godot 4</a></h3>
+<p>Exact BPM-to-ms and 44.1kHz/48kHz sample math, beat-phase HUD pulses, and bar-quantized track transitions.</p>
+<p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
+</li>
+<li class="card tool-card">
+<h3><a href="guides/godot-4-2d-camera-deadzone-lookahead-and-shake/index.html">How to build a 2D camera with deadzone, lookahead and pixel snap in Godot 4</a></h3>
+<p>Deadzone clamping to prevent micro-jitter, velocity lookahead smoothing, world bounds limits, integer pixel snap and trauma shake.</p>
 <p class="small">Tested in Godot 4.7.2. Updated 17 Dec 2026.</p>
 </li>
 </ul>

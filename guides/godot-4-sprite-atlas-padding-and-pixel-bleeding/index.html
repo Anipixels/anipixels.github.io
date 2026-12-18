@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godot 4 Sprite Atlas Padding, Extrusion &amp; Bleed Fix | Anipixels</title>
+<meta name="description" content="Stop 2D tile seams and sprite edge bleeding in Godot 4 using 1px border extrusion, cell spacing, AtlasTexture filter_clip and seam audits.">
+<link rel="canonical" href="https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anipixels">
+<meta property="og:title" content="Godot 4 Sprite Atlas Padding, Extrusion &amp; Bleed Fix | Anipixels">
+<meta property="og:description" content="Stop 2D tile seams and sprite edge bleeding in Godot 4 using 1px border extrusion, cell spacing, AtlasTexture filter_clip and seam audits.">
+<meta property="og:url" content="https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/">
+<meta property="og:image" content="https://anipixels.github.io/assets/packs/crisp-juice/cover.png">
+<meta property="og:image:width" content="630">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Crisp Juice cover image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12141a">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/#article",
+   "headline": "How to fix sprite atlas pixel bleeding with padding and extrusion in Godot 4",
+   "description": "Stop 2D tile seams and sprite edge bleeding in Godot 4 using 1px border extrusion, cell spacing, AtlasTexture filter_clip and seam audits.",
+   "url": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/",
+   "mainEntityOfPage": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/",
+   "image": [
+    "https://anipixels.github.io/assets/packs/crisp-juice/cover.png"
+   ],
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "author": {
+    "@type": "Organization",
+    "name": "Anipixels",
+    "url": "https://anipixels.github.io/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Anipixels",
+    "url": "https://anipixels.github.io/"
+   },
+   "inLanguage": "en",
+   "proficiencyLevel": "Beginner"
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/#howto",
+   "name": "How to fix sprite atlas pixel bleeding with padding and extrusion in Godot 4",
+   "description": "Leave at least 2 px spacing between packed cells, extrude each sprite or tile's outer 1 px border outward into the gutter using AtlasPadder, and enable AtlasTexture.filter_clip = true so subpixel camera movement or bilinear filtering never samples neighbor frames.",
+   "url": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/",
+   "image": "https://anipixels.github.io/assets/packs/crisp-juice/cover.png",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Detect zero-spacing seam collisions before packing",
+     "text": "Check grid divisibility and flag touching opaque borders on adjacent cells.",
+     "url": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/#audit"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Extrude cell edges and enable filter_clip on AtlasTexture",
+     "text": "Copy edge pixels into a 1 px gutter and set filter_clip = true on every slice.",
+     "url": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/#extrude"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Anipixels",
+     "item": "https://anipixels.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://anipixels.github.io/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to fix sprite atlas pixel bleeding with padding and extrusion in Godot 4",
+     "item": "https://anipixels.github.io/guides/godot-4-sprite-atlas-padding-and-pixel-bleeding/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body style="--accent:#7dd3fc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="../../index.html"><img src="../../assets/favicon.svg" alt="" width="30" height="30">ANIPIXELS</a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../../index.html#packs">Packs</a></li>
+<li><a href="../../index.html#tools">Free tools</a></li>
+<li><a href="../../guides/index.html" aria-current="page">Guides</a></li>
+<li><a href="../../index.html#games">Games</a></li>
+<li><a href="../../index.html#about">About</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Anipixels</a></li><li><a href="../index.html">Guides</a></li><li aria-current="page">How to fix sprite atlas pixel bleeding with padding and extrusion in Godot 4</li></ol></nav>
+<article class="guide">
+<span class="pill">Guide</span>
+<h1>How to fix sprite atlas pixel bleeding with padding and extrusion in Godot 4</h1>
+<p class="guide-meta">Updated 17 Dec 2026. Tested in Godot 4.7.2. By Anipixels.</p>
+<p class="pack-line"><strong>Pack for this guide:</strong> <a href="../../packs/crisp-juice/index.html">Crisp Juice</a> (<a class="ext" href="https://anipixels.itch.io/crisp-juice-free" rel="noopener">free sampler on itch.io</a>). Also fits: <a href="../../packs/crisp-pixel-icons/index.html">Crisp Pixel Icons</a>, <a href="../../packs/crisp-icons/index.html">Crisp Icons</a>, <a href="../../packs/crisp-pixel/index.html">Crisp Pixel</a>.</p>
+<div class="card callout answer">
+<p><strong>Short answer:</strong> Leave at least 2 px spacing between packed cells, extrude each sprite or tile's outer 1 px border outward into the gutter using <code>AtlasPadder</code>, and enable <code>AtlasTexture.filter_clip = true</code> so subpixel camera movement or bilinear filtering never samples neighbor frames.</p>
+</div>
+
+<nav class="toc" aria-label="Steps">
+<h2>Steps</h2>
+<ol>
+<li><a href="#audit">Detect zero-spacing seam collisions before packing</a></li>
+<li><a href="#extrude">Extrude cell edges and enable filter_clip on AtlasTexture</a></li>
+</ol>
+</nav>
+
+<section id="audit">
+<h2>1. Detect zero-spacing seam collisions before packing</h2>
+<p class="code-label">bleed_audit.gd</p>
+<pre><code>class_name BleedAudit
+extends RefCounted
+
+
+static func inspect_sheet(img: Image, cols: int, rows: int, margin: int = 0, spacing: int = 0) -&gt; Dictionary:
+	var w := img.get_width()
+	var h := img.get_height()
+	var usable_w := w - margin * 2 + spacing
+	var usable_h := h - margin * 2 + spacing
+	var clean_div := usable_w &gt; 0 and usable_h &gt; 0 and (usable_w % cols == 0) and (usable_h % rows == 0)
+	var cell_w := usable_w / cols if clean_div else 0
+	var cell_h := usable_h / rows if clean_div else 0
+	var risk_edges := 0
+
+	if clean_div and spacing == 0:
+		for c in range(cols - 1):
+			var seam_x := margin + (c + 1) * cell_w - 1
+			for y in range(margin, h - margin):
+				var a1 := img.get_pixel(seam_x, y).a
+				var a2 := img.get_pixel(seam_x + 1, y).a
+				if a1 &gt; 0.02 and a2 &gt; 0.02:
+					risk_edges += 1
+					break
+		for r in range(rows - 1):
+			var seam_y := margin + (r + 1) * cell_h - 1
+			for x in range(margin, w - margin):
+				var b1 := img.get_pixel(x, seam_y).a
+				var b2 := img.get_pixel(x, seam_y + 1).a
+				if b1 &gt; 0.02 and b2 &gt; 0.02:
+					risk_edges += 1
+					break
+
+	return {
+		"ok": clean_div and risk_edges == 0,
+		"clean_divisible": clean_div,
+		"cell_w": cell_w,
+		"cell_h": cell_h,
+		"bleed_risk_edges": risk_edges,
+	}</code></pre>
+<ul>
+<li>When two opaque tiles touch at a zero-pixel boundary, GPU half-texel sampling pulls neighbor colors into frame edges as subtle flickering lines.</li>
+<li>Inspect cell margins, spacing, extrusion padding and bleed risk on any sheet in our <a href="../../tools/sprite-atlas-slicer/index.html">Sprite Atlas Slicer &amp; Padding Checker</a>.</li>
+</ul>
+</section>
+
+<section id="extrude">
+<h2>2. Extrude cell edges and enable filter_clip on AtlasTexture</h2>
+<p class="code-label">atlas_padder.gd</p>
+<pre><code>class_name AtlasPadder
+extends RefCounted
+
+
+static func build_padded_atlas(frames: Array[Image], cols: int, spacing: int = 2, margin: int = 2, extrude_px: int = 1) -&gt; Dictionary:
+	if frames.is_empty():
+		return {"ok": false}
+	var cw := frames[0].get_width()
+	var ch := frames[0].get_height()
+	var rows := int(ceil(float(frames.size()) / float(cols)))
+	var pad := maxi(0, extrude_px)
+	var pitch_x := cw + pad * 2 + spacing
+	var pitch_y := ch + pad * 2 + spacing
+	var atlas_w := margin * 2 + cols * (cw + pad * 2) + maxi(0, cols - 1) * spacing
+	var atlas_h := margin * 2 + rows * (ch + pad * 2) + maxi(0, rows - 1) * spacing
+
+	var atlas := Image.create(atlas_w, atlas_h, false, Image.FORMAT_RGBA8)
+	var regions: Array[Rect2i] = []
+
+	for idx in range(frames.size()):
+		var src := frames[idx]
+		if src.get_format() != Image.FORMAT_RGBA8:
+			src = src.duplicate()
+			src.convert(Image.FORMAT_RGBA8)
+		var c := idx % cols
+		var r := idx / cols
+		var ox := margin + c * pitch_x + pad
+		var oy := margin + r * pitch_y + pad
+		atlas.blit_rect(src, Rect2i(0, 0, cw, ch), Vector2i(ox, oy))
+
+		# Extrude border pixels outward so GPU bilinear sampling never reads transparent black or neighbors
+		for e in range(1, pad + 1):
+			for x in range(cw):
+				atlas.set_pixel(ox + x, oy - e, src.get_pixel(x, 0))
+				atlas.set_pixel(ox + x, oy + ch - 1 + e, src.get_pixel(x, ch - 1))
+			for y in range(ch):
+				atlas.set_pixel(ox - e, oy + y, src.get_pixel(0, y))
+				atlas.set_pixel(ox + cw - 1 + e, oy + y, src.get_pixel(cw - 1, y))
+			for corner_y in range(1, pad + 1):
+				atlas.set_pixel(ox - e, oy - corner_y, src.get_pixel(0, 0))
+				atlas.set_pixel(ox + cw - 1 + e, oy - corner_y, src.get_pixel(cw - 1, 0))
+				atlas.set_pixel(ox - e, oy + ch - 1 + corner_y, src.get_pixel(0, ch - 1))
+				atlas.set_pixel(ox + cw - 1 + e, oy + ch - 1 + corner_y, src.get_pixel(cw - 1, ch - 1))
+
+		regions.append(Rect2i(ox, oy, cw, ch))
+
+	var tex := ImageTexture.create_from_image(atlas)
+	return {"ok": true, "image": atlas, "texture": tex, "regions": regions, "cell_size": Vector2i(cw, ch)}
+
+
+static func slice_atlas_textures(tex: Texture2D, regions: Array[Rect2i]) -&gt; Array[AtlasTexture]:
+	var out: Array[AtlasTexture] = []
+	for rect in regions:
+		var at := AtlasTexture.new()
+		at.atlas = tex
+		at.region = Rect2(rect)
+		at.filter_clip = true
+		out.append(at)
+	return out</code></pre>
+<p>Extruding edge pixels outward guarantees even smooth-filtered UI sheets or mipmapped sprites from <a href="../../packs/crisp-juice/index.html">Crisp Juice</a> and <a href="../../packs/crisp-pixel-icons/index.html">Crisp Pixel Icons</a> sample their own edge color at cell boundaries.</p>
+</section>
+
+<section id="tested">
+<h2>How this was tested</h2>
+<p>Run headless in Godot 4.7.2 with <code>Crisp Pixel Icons Free</code> (<code>sword.png</code>, <code>potion_red.png</code>, <code>gem_ruby.png</code>) and <code>Crisp Juice Free</code> (<code>gem_burst_blue.png</code>): verified tight-seam bleed flagging, 2 px spacing + 1 px edge extrusion pixel parity, <code>AtlasTexture.filter_clip</code> setup, and 192x192 cell divisibility.</p>
+</section>
+
+<section id="free-assets" aria-label="Free assets to try">
+<div class="card callout">
+<h2>Free assets to try</h2>
+<p><strong>Crisp Juice Free &amp; Sprite Atlas Slicer</strong>: 12 clean VFX sprite sheets + live padding &amp; bleed inspector. <a class="ext" href="https://anipixels.itch.io/crisp-juice-free" rel="noopener">Download Crisp Juice Free</a> or slice sheets in the <a href="../../tools/sprite-atlas-slicer/index.html">Sprite Atlas Slicer &amp; Padding Checker</a>.</p>
+<p>Pack crisp 2D atlases from <a href="../../packs/crisp-juice/index.html">Crisp Juice</a> ($6.99), <a href="../../packs/crisp-pixel-icons/index.html">Crisp Pixel Icons</a> ($4.99), <a href="../../packs/crisp-icons/index.html">Crisp Icons</a> ($4.99), and <a href="../../packs/crisp-pixel/index.html">Crisp Pixel</a> ($6.99). Claude (an AI assistant) designed everything in this pack (clean procedural sprites &amp; UI). All 25 Crisp packs are also in the <a class="ext" href="https://itch.io/s/203391/crisp-everything-bundle" rel="noopener">Crisp Everything Bundle</a> for $19.99.</p>
+</div>
+</section>
+
+<section>
+<h2>More guides</h2>
+<ul>
+<li><a href="../godot-4-game-juice-vfx/index.html">How to add game juice and hit effects with sprite-sheet VFX in Godot 4</a></li>
+<li><a href="../godot-4-svg-png-game-icons/index.html">How to use SVG and PNG game icons in Godot 4</a></li>
+</ul>
+<p><a href="../index.html">All guides</a></p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="cols">
+<div>
+<h2>How these are made</h2>
+<p>Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.</p>
+</div>
+<div>
+<h2>Licence for the sampler files on this site</h2>
+<p>The free sampler files used on this site may be used in any number of commercial and non-commercial projects, modified freely, and credit is not required. They may not be resold, redistributed or given away as files, on their own or inside another asset pack, sound library, UI kit or template. <a href="../../index.html#licence">Full licence texts</a>.</p>
+</div>
+</div>
+<p><a href="../../packs/compare/index.html">Which Crisp pack do I need?</a> Every pack by job, with contents, formats, engines, prices and free samplers.</p>
+<p>Anipixels sells its packs on itch.io and, for a direct card checkout, on Payhip: the same packs at the same price.
+Prices are in US dollars as listed on 16 December 2026; the store page always shows the current price.
+This site makes no external requests and uses no cookies, analytics or trackers.</p>
+</div>
+</footer>
+</body>
+</html>
