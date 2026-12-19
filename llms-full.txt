@@ -7,7 +7,7 @@ Licence (the LICENSE.txt in every pack and sampler): use the files in any number
 Prices are in US dollars as listed on 16 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 25 packs below for $19.99 (the single prices add up to $152.75): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (11 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter (at the end) is sold on its own and is not in the bundle.
+The Crisp Everything Bundle contains all 25 packs below for $19.99 (the single prices add up to $152.75): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (11 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter and Crisp Cozy Farm & Shop Sim (at the end) are sold on their own and are not in the bundle.
 
 ## Crisp UI
 
@@ -1228,3 +1228,28 @@ Works with: Godot 4.4 or newer, standard or .NET build (pure GDScript). Built an
 Licence: Use the code and the assets in any number of commercial or non-commercial games, no credit needed. You may not resell or redistribute the kit, its code as a template, or its assets on their own. The Fredoka font is under the SIL Open Font License.
 
 How it was made: Claude (an AI assistant) designed everything in this pack. The code was written by Claude, the 3D models were built from code, the UI graphics drawn by code and the sounds synthesized in code. No AI image, 3D or audio generators, no third-party art or sound.
+
+## Crisp Cozy Farm & Shop Sim
+
+- Kind: Godot 4 cozy farming & shop addon (no page on this site; the itch.io page is the reference)
+- Summary: Drop-in Godot 4.7+ typed GDScript 2.0 cozy farming & shop starter kit: CropDefs, FarmGrid, Seasons, Shop Counter, SHA-256 v2 Save + UI, Icons, SFX & VFX.
+- Contents: 8 typed GDScript 2.0 modules (CropDefs, FarmGrid, Seasons & Day Clock, Inventory, Shop Counter, SHA-256 v2 Save, Audio, VFX), 28 Crisp Cute 9-slice UI graphics, 27 cozy icons, 14 OGG SFX, 8 Cozy VFX sheets, offline CATALOG.html and 38 automated tests
+- Formats: Godot 4.3+ addon (pure GDScript 2.0) + PNG UI/icons/VFX + OGG SFX
+- Price: $29.99 on itch.io: https://anipixels.itch.io/crisp-cozy-farm-sim
+- Free Download demo sampler + playable 960x640 HTML5 sandbox on the pack page: https://anipixels.itch.io/crisp-cozy-farm-sim
+- In the Crisp Everything Bundle: no
+
+Systems included:
+- CrispCropDef & CrispFarmGrid: stage-based growth, single-harvest & regrowing crops (Strawberry, Tomato, Corn), seasonal guards, tilling, watering, fertilizer (2x growth) and morning moisture resets
+- CrispDayClock & CrispFarmInventory: 28-day seasons, 6:00 AM - midnight clock, daylight tints, stamina & exhaustion, gold wallet and categorized stacks
+- CrispShopCounter: seed purchasing, direct counter selling, daily rotating Hot Crop multipliers (1.4x/1.5x) and overnight shipping bin settlement
+- CrispFarmSave: schema-versioned JSON persistence with automated v1 -> v2 save migration and canonical SHA-256 tamper rejection
+- CrispFarmAudio & CrispFarmVfx: 14-cue pooled OGG SFX player and 8 self-cleaning Sprite2D Cozy VFX bursts with deterministic zero-leak teardown
+- Bundled art & audio: 28 Crisp Cute Honey 9-slice UI sprites, 27 curated 32x32 cozy/tool/crop/shop icons, 14 cozy OGG SFX and 8 Cozy VFX sprite sheets
+- Playable demo/farm_demo.tscn, offline searchable CATALOG.html and 38/38 automated Godot 4.7.2 headless checks (0 errors, 0 warnings, 0 leaks)
+
+Works with: Godot 4.3+ (built and tested headless in Godot 4.7.2, pure GDScript 2.0).
+
+Licence: Commercial and non-commercial royalty-free licence across unlimited Godot 4 games and jams, no credit required. Do not resell or redistribute the raw addon, scripts, art, or audio files on their own.
+
+How it was made: Claude (an AI assistant) wrote the GDScript 2.0 addon modules, demo scene, procedural 9-slice UI art, pixel icons, procedural VFX sprite sheets, and DSP sound effects cleanly from scratch — zero AI image or audio generation models were used.
