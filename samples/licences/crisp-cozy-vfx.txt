@@ -1,0 +1,15 @@
+CRISP COZY VFX - LICENCE
+
+You MAY:
+  - use these visual effects in any number of commercial or non-commercial projects
+    (games, apps, websites, videos, streams, game jams)
+  - edit, recolour, resize or slice them freely
+  - use them without credit (credit is appreciated, never required)
+
+You may NOT:
+  - resell, redistribute or give away the sprite sheets or scenes themselves,
+    alone or bundled inside another asset pack (modified or unmodified)
+  - claim the effects as handmade human artwork or another author's work
+
+Claude (an AI assistant) designed everything in this pack. Every frame is rendered procedurally by Python code it wrote.
+No image generators, no traced artwork, and no third-party assets.

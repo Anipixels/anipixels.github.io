@@ -7,7 +7,7 @@ Licence (the LICENSE.txt in every pack and sampler): use the files in any number
 Prices are in US dollars as listed on 23 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 Short version with links: https://anipixels.github.io/llms.txt . Comparison by job, with a FAQ: https://anipixels.github.io/packs/compare/ .
-The Crisp Everything Bundle contains all 25 packs below for $19.99 (the single prices add up to $152.75): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (11 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter and Crisp Cozy Farm & Shop Sim (at the end) are sold on their own and are not in the bundle.
+The Crisp Everything Bundle contains all 26 packs below for $19.99 (the single prices add up to $159.74): https://itch.io/s/203391/crisp-everything-bundle , or direct by card: https://payhip.com/b/Q371Z . Category bundles: Crisp Complete SFX Bundle (11 packs, $12.99): https://itch.io/s/229392/crisp-complete-sfx-bundle; Crisp Complete UI & Icons Bundle (8 packs, $11.99): https://itch.io/s/229393/crisp-complete-ui-icons-bundle . Crisp Cozy Starter and Crisp Cozy Farm & Shop Sim (at the end) are sold on their own and are not in the bundle.
 
 ## Crisp UI
 
@@ -1199,6 +1199,46 @@ Free sampler: The free Download demo on itch.io has 26 WAV + OGG sounds, plus a 
 Licence: Use the sounds in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, layer, pitch or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the sounds themselves, on their own or as part of another sound library or asset pack, modified or not, and you may not claim them as your own original work in a sound library.
 
 How it was made: Every sound is synthesised from scratch by code that was written with Claude, an AI assistant. No recorded samples and no AI audio-generation models were used.
+
+## Crisp Cozy VFX
+
+- Page: https://anipixels.github.io/packs/crisp-cozy-vfx/
+- Kind: VFX sprite sheets
+- Summary: Crisp Cozy VFX brings 72 crisp 3x-supersampled HD anti-aliased 2D visual effects across 8 cozy categories (Farming, Cooking, Fishing, Weather, CozyHome, Emotes, CozyMagic, UIRewards). Every effect includes a transparent 30 fps PNG sprite sheet (192x192 or 256x256 cells), individual PNG frames in Frames/, sheets.json metadata, and a verified Godot 4.3+ Sprite2D addon—tuned with warm tones and soft outlines to pop on both dark and cream scenes.
+- Contents: 72 sprite-sheet effects in 8 folders
+- Formats: Transparent PNG sprite sheets, Frames/ PNGs, sheets.json, CATALOG.html, Godot 4 addon, Unity C# player
+- Price: $6.99 on itch.io: https://anipixels.itch.io/crisp-cozy-vfx
+- Free sample: 12 effects as a free Download demo file on the pack's itch.io page (no separate free page): https://anipixels.itch.io/crisp-cozy-vfx
+- In the Crisp Everything Bundle: yes
+
+What is included:
+- Farming (9): watering can splashes, soil puffs, seed sprouts, harvest sparkles, sickle sweeps, fertilizer blooms, puddle ripples, honey drips, blossom gusts
+- Cooking (9): kettle steam loops, simmering bubbles, pan sizzle bursts, flour puffs, honey glaze swirls, hearth embers, seasoning sprinkles, baking chimes, dish ready bursts
+- Fishing (9): bobber splashes, expanding water rings, ! bite alerts, reel tension sprays, catch fanfares, bubble trails, lilypad dew sparkles, wave crests, golden catch novas
+- Weather (9): firefly drifts, cherry petals, autumn leaves, cozy snowfall, sunbeam motes, dandelion fluff, gentle raindrops, rainbow shimmer arcs, chimney smoke loops
+- CozyHome (9): hearth glows, candle flickers, lantern auras, dust bunny poofs, broom sweep puffs, pillow feathers, fairy lights strings, teacup warmth, windchime ripples
+- Emotes (9): happy hearts, double hearts, music notes, sleepy Zzz loops, lightbulb ideas, ? puffs, sweat drops, blush shimmers, cozy tea bliss
+- CozyMagic (9): healing herb auras, fairy dust bursts, moonbeam veils, starlight wand trails, flower ring casts, butterfly bursts, potion fizz pops, blessing halos, astral lantern sparks
+- UIRewards (9): coin sparkles, gem gleams, level-up ribbons, achievement badges, quest pin pings, cozy stitch border loops, soft tap ripples, star showers, sticker pops
+
+Files and formats:
+- Transparent 30 fps PNG sprite sheets in Sheets/ (192x192 & 256x256 cells) plus individual PNG frames in Frames/.
+- sheets.json metadata + offline searchable CATALOG.html browser.
+- Godot 4.3+ addon in addons/crisp_cozy_vfx/ (72 Sprite2D scenes + CrispCozyVfx.spawn(), verified headless in Godot 4.7.2) + starter Unity/CrispVfxFlipbook.cs.
+
+Works with: Tested headless in Godot 4.7.2 (addons/crisp_cozy_vfx/ included). Universal PNG sprite sheets and Frames/ sequences work in any 2D engine.
+
+Details:
+- 72 effects in 8 categories (24 periodic seamless loops + 48 one-shots) at 30 fps straight alpha.
+- 192x192 and 256x256 square cells in Sheets/ plus individual PNG sequences in Frames/ and sheets.json.
+- Tested headless in Godot 4.7.2: 72 self-cleaning Sprite2D scenes, CrispCozyVfx.spawn(), finished signal, cozy_vfx_demo.tscn (0 errors, 0 warnings).
+- Universal PNG sprite sheets and frame sequences import cleanly into Unity, GameMaker, Construct, Phaser, and RPG Maker MZ.
+
+Free sampler: The free Download demo file on itch.io includes 12 curated effects spanning all 8 cozy categories, plus all 72 effects in the playable 960x640 browser showcase.
+
+Licence: Use the effects in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams). Edit, recolour, resize or otherwise modify them. Credit is appreciated but never required. You may not resell, redistribute or give away the effects themselves, on their own or as part of another asset pack, modified or not, and you may not claim them as your own original work in an asset pack.
+
+How it was made: Every frame is drawn by code that was written with the help of Claude, an AI assistant. No AI image generators, no traced or third-party art.
 
 ## Crisp Cozy Starter
 
