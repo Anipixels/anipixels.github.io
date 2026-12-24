@@ -4,7 +4,7 @@
 
 How it is made: Claude (an AI assistant) made every pack, by writing the code that makes each asset: the sounds are synthesised from scratch, the graphics are drawn shape by shape and the 3D props are modelled and textured by code. No AI image, audio or 3D generators, no recorded samples, no scans and no third-party art. Every pack is opened and tested in real engines before it goes on sale.
 Licence (the LICENSE.txt in every pack and sampler): use the files in any number of commercial or non-commercial projects (games, apps, websites, videos, streams, game jams) and edit or modify them; credit is appreciated but never required; you may not resell, redistribute or give away the files themselves, on their own or inside another asset pack. Most of the licence files sum it up as: "put them in the things you make, just don't sell or share the pack." The music licence also forbids registering the music with Content ID or any other fingerprinting service.
-Prices are in US dollars as listed on 23 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
+Prices are in US dollars as listed on 24 December 2026; the store page always shows the current price. Every pack is sold on itch.io; packs with a Payhip link can also be bought direct by card there, at the same price.
 
 ## Choosing a pack
 
@@ -54,6 +54,8 @@ Prices are in US dollars as listed on 23 December 2026; the store page always sh
 - [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle): all 26 packs above for $19.99 (the single prices add up to $159.74). Buy direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter and Crisp Cozy Farm & Shop Sim (below) are not in it.
 - [Crisp Complete SFX Bundle](https://itch.io/s/229392/crisp-complete-sfx-bundle): 11 packs for $12.99 (instead of $63.89). All 11 sound effect packs (survival horror, cozy, UI, fantasy RPG, sci-fi, retro, puzzle, cards, winter, jingles) in one purchase.
 - [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle): 8 packs for $11.99 (instead of $49.92). 4 UI kits (casual, fantasy RPG, pixel RPG, pastel cozy), Crisp Pixel VN for Ren'Py, 2 icon libraries (vector + 16x16 pixel) and 8 pixel fonts.
+- [Crisp Cozy Bundle](https://itch.io/s/210834/crisp-cozy-bundle): 8 packs for $14.99 (instead of $44.92). 8 cozy & farming game packs: 1,669+ cozy/farming/winter SFX, 36 cozy music loops, pastel UI & Ren'Py GUI, 72 cozy VFX sheets and PS1 cabin 3D props.
+- [Crisp Pixel RPG Bundle](https://itch.io/s/210835/crisp-pixel-rpg-bundle): 10 packs for $14.99 (instead of $62.90). 10 RPG & pixel-art packs: fantasy & retro SFX, jingles, vector & pixel RPG UI kits, pixel & quest Ren'Py GUIs, vector & pixel icons and 8 pixel fonts.
 
 ## Godot 4 game templates & starter kits (sold on their own, not in the bundle)
 
