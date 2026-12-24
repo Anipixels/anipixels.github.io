@@ -53,9 +53,9 @@ Prices are in US dollars as listed on 24 December 2026; the store page always sh
 
 - [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle): all 26 packs above for $19.99 (the single prices add up to $159.74). Buy direct by card: https://payhip.com/b/Q371Z . Crisp Cozy Starter and Crisp Cozy Farm & Shop Sim (below) are not in it.
 - [Crisp Complete SFX Bundle](https://itch.io/s/229392/crisp-complete-sfx-bundle): 11 packs for $12.99 (instead of $63.89). All 11 sound effect packs (survival horror, cozy, UI, fantasy RPG, sci-fi, retro, puzzle, cards, winter, jingles) in one purchase.
-- [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle): 8 packs for $11.99 (instead of $49.92). 4 UI kits (casual, fantasy RPG, pixel RPG, pastel cozy), Crisp Pixel VN for Ren'Py, 2 icon libraries (vector + 16x16 pixel) and 8 pixel fonts.
-- [Crisp Cozy Bundle](https://itch.io/s/210834/crisp-cozy-bundle): 8 packs for $14.99 (instead of $44.92). 8 cozy & farming game packs: 1,669+ cozy/farming/winter SFX, 36 cozy music loops, pastel UI & Ren'Py GUI, 72 cozy VFX sheets and PS1 cabin 3D props.
-- [Crisp Pixel RPG Bundle](https://itch.io/s/210835/crisp-pixel-rpg-bundle): 10 packs for $14.99 (instead of $62.90). 10 RPG & pixel-art packs: fantasy & retro SFX, jingles, vector & pixel RPG UI kits, pixel & quest Ren'Py GUIs, vector & pixel icons and 8 pixel fonts.
+- [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle): 8 packs for $9.99 (instead of $49.92). 4 UI kits (casual, fantasy RPG, pixel RPG, pastel cozy), Crisp Pixel VN for Ren'Py, 2 icon libraries (vector + 16x16 pixel) and 8 pixel fonts.
+- [Crisp Cozy Bundle](https://itch.io/s/210834/crisp-cozy-bundle): 8 packs for $9.99 (instead of $44.92). 8 cozy & farming game packs: 1,669+ cozy/farming/winter SFX, 36 cozy music loops, pastel UI & Ren'Py GUI, 72 cozy VFX sheets and PS1 cabin 3D props.
+- [Crisp Pixel RPG Bundle](https://itch.io/s/210835/crisp-pixel-rpg-bundle): 10 packs for $9.99 (instead of $62.90). 10 RPG & pixel-art packs: fantasy & retro SFX, jingles, vector & pixel RPG UI kits, pixel & quest Ren'Py GUIs, vector & pixel icons and 8 pixel fonts.
 
 ## Godot 4 game templates & starter kits (sold on their own, not in the bundle)
 
@@ -82,7 +82,7 @@ Prices are in US dollars as listed on 24 December 2026; the store page always sh
 - [BPM & seamless loop bar calculator](https://anipixels.github.io/tools/bpm-loop-calculator/): BPM, time signature & bar math to exact ms, 44.1kHz/48kHz samples, tail-wrap cue points, live WebAudio metronome & Godot 4 / Unity dspTime export.
 - [2D camera shake & framing previewer](https://anipixels.github.io/tools/camera-shake-previewer/): live 2D canvas preview of deadzone, velocity lookahead, pixel-snap clamping & trauma shake across 16:9 / 960x640 / pixel viewports + Godot 4 / Unity C# export.
 - [Anipixels Starter Vault (Free on itch.io)](https://anipixels.itch.io/anipixels-starter-vault): 179 free curated commercial assets (SFX, UI, VFX & icons + offline CATALOG.html).
-- Also embedded as 5 standalone playable pages in itch.io's Tools category: [2D Game Juice & Hitstop Sandbox](https://anipixels.itch.io/2d-game-juice-hitstop-sandbox), [Sprite Atlas Slicer & Padding Checker](https://anipixels.itch.io/sprite-atlas-slicer), [Pixel Dialog Box Generator](https://anipixels.itch.io/pixel-dialog-box-generator), [Game Color Palette & Hue-Shift Ramp Generator](https://anipixels.itch.io/game-color-palette-generator), [2D Camera Shake & Framing Previewer](https://anipixels.itch.io/2d-camera-shake-previewer).
+- Also embedded as 7 standalone playable pages in itch.io's Tools category: [2D Game Juice & Hitstop Sandbox](https://anipixels.itch.io/2d-game-juice-hitstop-sandbox), [Sprite Atlas Slicer & Padding Checker](https://anipixels.itch.io/sprite-atlas-slicer), [Pixel Dialog Box Generator](https://anipixels.itch.io/pixel-dialog-box-generator), [Game Color Palette & Hue-Shift Ramp Generator](https://anipixels.itch.io/game-color-palette-generator), [2D Camera Shake & Framing Previewer](https://anipixels.itch.io/2d-camera-shake-previewer), [9-Slice UI Panel & Margin Tester](https://anipixels.itch.io/9-slice-ui-panel-tester), [RPG Loot Drop & Pity Simulator](https://anipixels.itch.io/rpg-loot-drop-simulator).
 
 ## How-to guides
 
